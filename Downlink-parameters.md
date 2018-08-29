@@ -1,6 +1,6 @@
 ### Downlink transmitter parameters
 
-* Transceiver model: ISIS TRXVU
+* Transceiver model: ISIS TRXVU Rev.B
 * Transmitter frequency: 435.275 MHz
 * Total frequency error: 100 Hz
 * Peak output power: 27 dBm (0.5 W)
