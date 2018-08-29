@@ -1,0 +1,21 @@
+## About
+We would like to invite worldwide radio amateur community to contribute to mission of our satellite. Every received frame, IQ recording or just information about presence of signal will be greatly welcomed. To simplify the process of receiving, decoding, parsing and data collection we prepared dedicated **PW-Sat2 Ground Station Software** for receiving and decoding along with **a cloud-based service** for data collection.
+
+
+## Table of contents 
+
+1. Quick Start Guide
+2. PW-Sat2 Ground Station Software Guide
+    1. Description of architecture
+    2. Installation guide
+    3. Credentials loading 
+    3. Signal sources
+    4. Demodulator/decoder
+    5. Received frames list
+    6. Cloud upload
+    7. Troubleshooting
+    8. Alternatives
+3. Testing your ground station
+    1. Creating PW-Sat2 transmitter mock
+    2. PW-Sat2 IQ recording
+4. FAQ
