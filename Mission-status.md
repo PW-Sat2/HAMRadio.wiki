@@ -8,7 +8,3 @@ Nominal mission duration: 40 days
 
 For more details on mission profile, orbit etc. please visit our [webpage](http://pw-sat.pl/en/home-page/).
 
-## TLE data
-
-Link to TLE data (for Orbitron, GPredict, etc.): 
-
