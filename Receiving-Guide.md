@@ -4,7 +4,7 @@ We would like to invite worldwide radio amateur community to contribute to missi
 
 ## Table of contents 
 
-1. Quick Start Guide
+1. [[Quick Start Guide|Quick-Start-Guide]]
 2. PW-Sat2 Ground Station Software Guide
     1. Description of architecture
     2. Installation guide
