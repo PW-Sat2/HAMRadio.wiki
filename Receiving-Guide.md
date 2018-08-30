@@ -6,7 +6,7 @@ We would like to invite worldwide radio amateur community to contribute to missi
 
 1. [[Quick Start Guide|Quick-Start-Guide]]
 2. PW-Sat2 Ground Station Software Guide
-    1. Description of architecture
+    1. [[General architecture and data flow|General-architecture-and-data-flow]]
     2. Installation guide
     3. Credentials loading 
     3. Signal sources
