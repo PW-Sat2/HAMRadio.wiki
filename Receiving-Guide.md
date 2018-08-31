@@ -14,7 +14,7 @@ We would like to invite worldwide radio amateur community to contribute to missi
     5. Received frames list
     6. Cloud upload
     7. [[Troubleshooting|Troubleshooting]]
-    8. Alternatives
+    8. Alternative ways
 3. Testing your ground station
     1. Creating PW-Sat2 transmitter mock
     2. PW-Sat2 IQ recording
