@@ -2,7 +2,7 @@
 
 Modules highlighted in green are parts of PW-Sat2 Ground Station Desktop Software whereas block highlighted in blue is our cloud service.
 
-1. Signal source - provides controls for tuning parameters of SDR/IQ recording/line in, acquires signal from selected source and sends it via ZMQ protocol
+1. [[Signal source|Signal-source]] - provides controls for tuning parameters of SDR/IQ recording/line in, acquires signal from selected source and sends it via ZMQ protocol
 2. I/Q data via ZeroMQ connection - see details
 3. Demodulator/frame decoder - gets I/Q data from signal source, performs filtering, demodulation, deframing and sends valid PW-Sat2 raw frames via ZMQ protocol.
 4. Raw frames transferred via ZMQ protocol - see details
