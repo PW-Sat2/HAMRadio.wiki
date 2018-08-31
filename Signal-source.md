@@ -24,7 +24,6 @@ You can use decoded
 ### Windows
 
 #### Recorded I/Q files
-You can use decoded 
 
 #### Funcube Dongle Pro+
 
