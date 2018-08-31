@@ -15,5 +15,9 @@ You can use decoded
 
 ### Pluto SDR
 
+## Technical details
+
+All signal sources are generated from GnuRadio Companion flow graphs, freezed by Pyinstaller and run from the main app.
+
 
 
