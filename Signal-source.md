@@ -1,0 +1,19 @@
+## About
+Signal source module aims to deliver I/Q data for demodulator. There are numerous supported signal sources. For each type of the source there are provided controls for parameters tuning.
+
+## Running
+In main window go to tab "Signal source", choose proper source and click "Run source". It might take a while to show window with a signal source.
+
+## Available sources
+
+### Recorded I/Q files
+You can use decoded 
+
+### Funcube Dongle Pro+
+
+### RTL-SDR
+
+### Pluto SDR
+
+
+
