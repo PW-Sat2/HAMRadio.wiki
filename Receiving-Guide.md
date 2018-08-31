@@ -9,7 +9,7 @@ We would like to invite worldwide radio amateur community to contribute to missi
     1. [[General architecture and data flow|General-architecture-and-data-flow]]
     2. Installation guide
     3. Credentials loading 
-    3. Signal sources
+    3. [[Signal sources|Signal-source]]
     4. Demodulator/decoder
     5. Received frames list
     6. Cloud upload
