@@ -33,6 +33,6 @@ You can use decoded
 ## Technical details
 
 All signal sources are generated from GnuRadio Companion flow graphs, freezed by Pyinstaller and run from the main app.
-
+GnuRadio Companion flow graphs for all signal sources are [available in our repository](https://github.com/PW-Sat2/GSControl/tree/master/gnuradio/downlink/source).
 
 
