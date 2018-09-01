@@ -38,3 +38,4 @@ GnuRadio Companion flow graphs for all signal sources are [available in our repo
 Example of flow graph for FCD+:
 ![image](https://user-images.githubusercontent.com/6267528/44938164-7af20a00-ad7d-11e8-9b56-6f200d3e0d67.png)
 
+SDR center frequency is set to "PW-Sat2 Frequency" + "Frequency Offset" to get rid of DC spike. Since rest of the software (i.e. [[Demodulator|Demodulator-decoder]]) 
