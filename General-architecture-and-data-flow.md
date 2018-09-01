@@ -6,6 +6,6 @@ Modules highlighted in green are parts of PW-Sat2 Ground Station Desktop Softwar
 2. I/Q data via ZeroMQ connection - [[see details|Data-protocols-parameters#iq-data-via-zeromq-connection]]
 3. [[Demodulator/frame decoder|Demodulator-decoder]] - gets I/Q data from signal source, performs filtering, demodulation, deframing and sends valid PW-Sat2 raw frames via ZMQ protocol.
 4. Raw frames transferred via ZMQ protocol - [[see details|Data-protocols-parameters#raw-frames-transferred-via-zmq-protocol]]
-5. Frame receiver and cloud uploader - receives frames from demodulator, saves to `.frames` file and uploads frames to our cloud-based service.
+5. [[Frame receiver|Received-frames-list]] and [[cloud uploader|Cloud-uploader]] - receives frames from demodulator, saves to `.frames` file and uploads frames to our cloud-based service.
 6. data send via POST requests in json format - [[see details|Data-protocols-parameters#data-send-via-post-requests-in-json-format]]
 7. Cloud service - available at [http://radio.pw-sat.pl/](radio.pw-sat.pl) - collects frames from radio amateurs and PW-Sat2 Team. It also allows for parsing of [[telemetry frames|Downlink-messages]], exploring data on charts etc.
