@@ -11,7 +11,8 @@ In main window go to tab "Signal source", choose proper source and click "Run so
 ### Linux
 
 #### Recorded I/Q files
-You can use decoded 
+
+You can choose recorded signal
 
 #### Funcube Dongle Pro+
 
