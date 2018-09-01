@@ -1,9 +1,6 @@
 ## About
 Signal source module aims to deliver I/Q data for demodulator. There are numerous supported signal sources. For each type of the source there are provided controls for parameters tuning.
 
-### For Software Defined Radio sources
-SDR center frequency is set to "PW-Sat2 Frequency" + "Frequency Offset" to get rid of DC spike. Since rest of the software (i.e. [[Demodulator|Demodulator-decoder]]) expects PW-Sat2 signal at center frequency, [Frequency Xlating FIR Filter](http://blog.sdr.hu/grblocks/xlating-fir.html) GRC block is used in order to get rid of introduced "Frequency Offset".
-
 ## Running
 In main window go to tab "Signal source", choose proper source and click "Run source". It might take a while to show window with a signal source.
 
@@ -13,25 +10,22 @@ In main window go to tab "Signal source", choose proper source and click "Run so
 
 ### Linux
 
-#### Recorded I/Q files
-
-You can choose recorded signal
-
-#### Funcube Dongle Pro+
-
-#### RTL-SDR
-
-#### Pluto SDR
-
-#### Line in (SSB, LSB)
+* **Recorded I/Q files** - You can choose recorded signal
+* **Funcube Dongle Pro+** - 
+* **RTL-SDR** - 
+* **Pluto SDR** -
+* **Line in (SSB, LSB)** -
 
 ### Windows
 
-#### Recorded I/Q files
+* **Recorded I/Q files** - 
+* **Funcube Dongle Pro+** -
+* **Line in (SSB, LSB)** -
 
-#### Funcube Dongle Pro+
+## Software Defined Radio sources
+SDR center frequency is set to "PW-Sat2 Frequency" + "Frequency Offset" to get rid of DC spike. Since rest of the software (i.e. [[Demodulator|Demodulator-decoder]]) expects PW-Sat2 signal at center frequency, [Frequency Xlating FIR Filter](http://blog.sdr.hu/grblocks/xlating-fir.html) GRC block is used in order to get rid of introduced "Frequency Offset".
 
-#### Line in (SSB, LSB)
+
 
 ## Technical details
 
