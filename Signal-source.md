@@ -10,7 +10,7 @@ In main window go to tab "Signal source", choose proper source and click "Run so
 
 ### Linux
 
-* **Recorded I/Q files** - You can choose recorded signal
+* **Recorded I/Q files** - you can choose recorded signal - check [[I/Q files format|I-Q-files-format]]
 * **Funcube Dongle Pro+** - 
 * **RTL-SDR** - 
 * **Pluto SDR** -
