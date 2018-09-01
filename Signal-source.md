@@ -1,6 +1,9 @@
 ## About
 Signal source module aims to deliver I/Q data for demodulator. There are numerous supported signal sources. For each type of the source there are provided controls for parameters tuning.
 
+### For Software Defined Radio sources
+SDR center frequency is set to "PW-Sat2 Frequency" + "Frequency Offset" to get rid of DC spike. Since rest of the software (i.e. [[Demodulator|Demodulator-decoder]]) expects PW-Sat2 signal at center frequency, [Frequency Xlating FIR Filter](http://blog.sdr.hu/grblocks/xlating-fir.html) GRC block is used in order to get rid of introduced "Frequency Offset".
+
 ## Running
 In main window go to tab "Signal source", choose proper source and click "Run source". It might take a while to show window with a signal source.
 
@@ -37,5 +40,3 @@ GnuRadio Companion flow graphs for all signal sources are [available in our repo
 
 Example of flow graph for FCD+:
 ![image](https://user-images.githubusercontent.com/6267528/44938164-7af20a00-ad7d-11e8-9b56-6f200d3e0d67.png)
-
-SDR center frequency is set to "PW-Sat2 Frequency" + "Frequency Offset" to get rid of DC spike. Since rest of the software (i.e. [[Demodulator|Demodulator-decoder]]) expects PW-Sat2 signal at center frequency, [Frequency Xlating FIR Filter](http://blog.sdr.hu/grblocks/xlating-fir.html) GRC block is used in order to get rid of introduced "Frequency Offset".
