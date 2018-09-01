@@ -10,7 +10,7 @@ We would like to invite worldwide radio amateur community to contribute to missi
     2. Installation guide
     3. [[Credentials loading|Credentials-loading]]
     3. [[Signal sources|Signal-source]]
-    4. Demodulator/decoder
+    4. [[Demodulator/decoder|Demodulator-decoder]]
     5. Received frames list
     6. Cloud upload
     7. [[Troubleshooting|Troubleshooting]]
