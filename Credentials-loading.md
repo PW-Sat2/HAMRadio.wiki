@@ -1,5 +1,5 @@
 1. **Obtaining credentials**   
-To obtain credentials go to our [cloud service](http://titan.gajoch.pl:9090/communication/yourcredentials) - but first you have to create an account ([sign up](http://radio.pw-sat.pl/signUp)) and then ([sign in](http://radio.pw-sat.pl/signIn)) to access the page. Download `zip` archive with your credentials.
+To obtain credentials go to our [cloud service](http://radio.pw-sat.pl/communication/yourcredentials) - but first you have to create an account ([sign up](http://radio.pw-sat.pl/signUp)) and then ([sign in](http://radio.pw-sat.pl/signIn)) to access the page. Download `zip` archive with your credentials.
 
 2. **Run the application and load credentials**   
 When credentials are not loaded main window of the application looks similarly as in the picture below:
@@ -13,6 +13,10 @@ Push button "**Load credentials from file**" or "**Load credentials file**" - a 
 Once credentials are loaded properly and authentication on server is successful the icon and your e-mail are visible in the application:   
     
 ![image](https://user-images.githubusercontent.com/6267528/44960628-385a3a00-af03-11e8-8dec-0a8025da9325.png)
+
+## Important information on re-generating credentials
+
+Each time you re-generate (download) credentials from [webpage](http://radio.pw-sat.pl/communication/yourcredentials) you have to load them again in application - just push "**Load credentials from file**" and select new file.
 
 
 
