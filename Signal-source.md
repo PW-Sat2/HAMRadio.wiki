@@ -10,7 +10,9 @@ In main window go to tab "Signal source", choose proper source and click "Run so
 
 ### Linux
 
-* **Recorded I/Q files** - you can choose a file with recorded signal - check [[I/Q files format|I-Q-files-format]]
+* **Recorded I/Q files** - you can choose a file with recorded signal - check [[I/Q files format|I-Q-files-format]]. If center frequency of the I/Q file is not the PW-Sat2 center frequency, there is a frequency offset field (in Hz) where you can specify the actual offset:
+![image](https://user-images.githubusercontent.com/6267528/44956711-bc430080-aec8-11e8-8ddc-ef9b6ff46c6d.png)
+
 * **Funcube Dongle Pro+**
 * **RTL-SDR**
 * **Pluto SDR**
