@@ -14,13 +14,13 @@ In main window go to tab "Signal source", choose proper source and click "Run so
 * **Funcube Dongle Pro+**
 * **RTL-SDR**
 * **Pluto SDR**
-* **Line in (SSB, LSB)**
+* **Line in (SSB)**
 
 ### Windows
 
 * **Recorded I/Q files**
 * **Funcube Dongle Pro+**
-* **Line in (SSB, LSB)**
+* **Line in (SSB)**
 
 ## Software Defined Radio sources
 SDR center frequency is set to "PW-Sat2 Frequency" + "Frequency Offset" to get rid of DC spike. Since rest of the software (i.e. [[Demodulator|Demodulator-decoder]]) expects PW-Sat2 signal at center frequency, [Frequency Xlating FIR Filter](http://blog.sdr.hu/grblocks/xlating-fir.html) GRC block is used in order to get rid of introduced "Frequency Offset".
