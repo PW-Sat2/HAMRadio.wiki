@@ -25,6 +25,12 @@ Traceback (most recent call last):
 RuntimeError: Failed to open rtlsdr device.
 [1397] Failed to execute script grc_part
 ```
+the most important part is:
+```
+usb_open error -3
+Please fix the device permissions, e.g. by installing the udev rules file rtl-sdr.rules
+```
+
 3. To add udev rules follow next steps.
 4. Run `sudo lsusb`, look for similar line: `Bus 001 Device 008: ID 0bda:2838 Realtek Semiconductor Corp.`. The important parts are `0bda` (the vendor id) and `2838` (the product id). 
 
