@@ -5,7 +5,7 @@
 
 1. Create an account ([sign up](http://radio.pw-sat.pl/signUp)) and then ([sign in](http://radio.pw-sat.pl/signIn)) on our service dedicated for radio amateurs.
 2. [Download PW-Sat2 Ground Station Desktop Application](http://radio.pw-sat.pl/communication/desktopsoftware) for your platform and [[install/run|Installation-guide]] it
-3. [Download credentials](http://radio.pw-sat.pl/communication/yourcredentials) for your account and load them in the desktop application (Account section)
+3. [Download credentials](http://radio.pw-sat.pl/communication/yourcredentials) for your account and load them in the desktop application ([[Account section|Credentials-loading]])
 4. Make sure that you have installed all needed drivers for your SDR receiver (click for details)
 5. **Run selected Signal source** in Ground Station Application
 
