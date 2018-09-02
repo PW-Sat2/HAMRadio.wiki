@@ -1,6 +1,5 @@
 
 ### RTL-SDR source is now launching
-### Detecting problem
 1. Run the software in terminal:
 ```
 ./PW-Sat2_Ground_Station
