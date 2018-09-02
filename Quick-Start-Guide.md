@@ -9,7 +9,7 @@
 4. Make sure that you have installed all needed drivers for your SDR receiver (click for details)
 5. **Run selected Signal source** in Ground Station Application. Keep signal source window open so it can deliver I/Q data to demodulator. Go to next step.
 
-6. **Run Demodulator** - choose bitrate (see how to figure out bitrate). Keep demodulator window open so it can decode I/Q data and deliver decoded frames to main window. Go to next step.
+6. **Run Demodulator** - choose symbol rate (see [[how to determine current symbol rate|Current-symbol-rate]]). Keep demodulator window open so it can decode I/Q data and deliver decoded frames to main window. Go to next step.
 
 7. Decoded frames should appear in Main Window
 8. By default received frames will be uploaded to cloud. Each uploaded frame has its own UUID - click a link to view frame in the cloud. Note that only telemetry frames are automatically decoded.  
