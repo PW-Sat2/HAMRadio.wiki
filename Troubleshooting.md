@@ -32,5 +32,6 @@ RuntimeError: Failed to open rtlsdr device.
 5. Create a new file as root named `/etc/udev/rules.d/20.rtlsdr.rules` that contains the following line:
 ```SUBSYSTEM=="usb", ATTRS{idVendor}=="0bda", ATTRS{idProduct}=="2838", GROUP="adm", MODE="0666", SYMLINK+="rtl_sdr"```
 With the vendor and product ids for your particular dongle.
-6. Restart machine
+6. Make sure that normal user has rights to access the file `/etc/udev/rules.d/20.rtlsdr.rules`
+7. Run `sudo service udev restart` and restart machine
 
