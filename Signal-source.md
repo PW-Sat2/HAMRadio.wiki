@@ -29,7 +29,8 @@ In main window go to tab "Signal source", choose proper source and click "Run so
 ## Software Defined Radio sources
 SDR center frequency is set to "PW-Sat2 Frequency" + "Frequency Offset" to get rid of [DC spike](https://ukhas.org.uk/_media/guides:sdr3.png). Since rest of the software (i.e. [[Demodulator|Demodulator-decoder]]) expects PW-Sat2 signal at center frequency, [Frequency Xlating FIR Filter](http://blog.sdr.hu/grblocks/xlating-fir.html) GRC block is used in order to get rid of introduced "Frequency Offset".   
    
-Satellite signal's center frequency should be at center frequency of waterfall in signal source
+Satellite signal's center frequency should be at center frequency of waterfall in signal source, like in this image:   
+    
 ![image](https://user-images.githubusercontent.com/6267528/44960477-9d606080-af00-11e8-8a75-074f69b8c46c.png)
 
 
