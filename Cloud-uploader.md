@@ -20,6 +20,12 @@ Toggling button again to auto-upload will send all not uploaded frames from the 
 ![image](https://user-images.githubusercontent.com/6267528/44990027-18248c80-af90-11e8-96fd-bb5675910bd1.png)   
 * Upload error:   
 ![image](https://user-images.githubusercontent.com/6267528/44990126-5457ed00-af90-11e8-8323-ded0de0bba8f.png)   
+    
+### Exiting with not completed uploads
+
+If a list contains frames that have not been uploaded to cloud, the application will show a popup at exit:   
+![image](https://user-images.githubusercontent.com/6267528/44995412-35168b00-afa3-11e8-8d55-27dd0e3aaf59.png)
+
 
 ## See uploaded frames in cloud service
 
