@@ -18,6 +18,6 @@ Raw frames are sent by ZeroMQ protocol via dedicated out-of-tree GRC block:
 ![image](https://user-images.githubusercontent.com/6267528/44945687-06f04a00-adef-11e8-89e6-9f74d315f169.png)   
 The block is available in [our repository](https://github.com/PW-Sat2/gr-kiss).   
 
-Raw frames are received in [[Received frames list|Received-frames-list]]. Python library used to receive data is [available in our repository](https://github.com/PW-Sat2/HAM-desktop-application/blob/main-app/libs/receiver.py)
+Raw frames are received in [[Received frames list|Received-frames-list-and-".frames"-files]]. Python library used to receive data is [available in our repository](https://github.com/PW-Sat2/HAM-desktop-application/blob/main-app/libs/receiver.py)
 
 ## Data send via POST requests in json format
