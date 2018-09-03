@@ -36,6 +36,7 @@ Satellite signal's center frequency should be at center frequency of waterfall i
 
 ## SSB signal source
 
+_available soon_
 
 ## Troubleshooting 
 
