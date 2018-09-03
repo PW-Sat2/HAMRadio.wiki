@@ -11,6 +11,8 @@ Currently we support (and test on):
 * Debian Stable, Testing
 * Arch (version?)
 
+But the application is expected to work on most of Linux distros.
+
 #### Running
 
 1. Download file for your platform and extract files from archive - it should contain files and folders like in following picture:   
