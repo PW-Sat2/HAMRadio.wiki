@@ -14,6 +14,10 @@ Once credentials are loaded properly and authentication on server is successful 
     
 ![image](https://user-images.githubusercontent.com/6267528/44960628-385a3a00-af03-11e8-8dec-0a8025da9325.png)
 
+If credentials are wrong or obsolete the application shows problem with authentication:
+![image](https://user-images.githubusercontent.com/6267528/44984215-3ed8c800-af7c-11e8-8e9c-93d02a9b4a96.png)   
+It's also the case when server id down or your internet connection doesn't work.
+
 ## Important information on re-generating credentials
 
 Each time you re-generate (download) credentials from [webpage](http://radio.pw-sat.pl/communication/yourcredentials) you have to load them again in application - just push "**Load credentials from file**" and select new file.
