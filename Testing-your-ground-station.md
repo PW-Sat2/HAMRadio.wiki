@@ -1,0 +1,4 @@
+You can test your ground station setup in several ways:
+
+* To test Ground Station application you can use [[I/Q files|PW-Sat2-Downlink-IQ-Signal-Recording]] and [[Recorded I/Q file source|Signal-source#available-sources]]
+* To perform full tests [[create mock of the PW-Sat2 downlink|Creating-PW-Sat2-downlink-transmitter-mock]]
