@@ -1,5 +1,7 @@
 * **[[Mission Status|Mission-status]]**
 * **[[Orbit and Tracking (TLE)|Orbit-and-Tracking-(TLE)]]**
+* **[[Downlink-parameters|Downlink-parameters]]**
+* **[[Downlink-messages|Downlink-messages]]**
 * **[[Receiving Guide|Receiving-Guide]]**
    * **[[Quick Start Guide|Quick-Start-Guide]]**
    * **[[PW-Sat2 Ground Station Software Guide|PW-Sat2-Ground-Station-Software]]**
