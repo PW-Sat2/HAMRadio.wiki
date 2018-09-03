@@ -1,3 +1,10 @@
+# Table of contents
+
+1. [[Application logs|Troubleshooting#application-logs]]
+2. [[Funcube Dongle Pro+ source is not launching on Arch|Troubleshooting#funcube-dongle-pro-source-is-not-launching-on-arch]]
+3. [[RTL-SDR source is not launching|Troubleshooting#rtl-sdr-source-is-not-launching]]
+
+
 ### Application logs
 
 Each time the application runs it creates a log file in `logs` directory:   
