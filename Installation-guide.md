@@ -11,7 +11,7 @@ Currently we support (and test on):
 * Debian Stable, Testing
 * Arch (version?)
 
-But the application is expected to work on most of Linux distros.
+However the application is expected to work on most of Linux distros.
 
 #### Running
 
