@@ -37,6 +37,17 @@ Satellite signal's center frequency should be at center frequency of waterfall i
 ## SSB signal source
 
 
+## Troubleshooting 
+
+If signal source cannot be launched, the reason can be found thanks to debug output. Launch the application in terminal:
+
+```
+cd pw-sat2-gs
+./PW-Sat2_Ground_Station
+```
+and click 'Run source' to see error message/exception.
+
+
 ## Technical details
 
 All signal sources are generated from GnuRadio Companion flow graphs, freezed by Pyinstaller and run from the main app.
