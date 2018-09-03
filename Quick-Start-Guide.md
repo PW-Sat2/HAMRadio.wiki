@@ -6,7 +6,7 @@
 1. Create an account ([sign up](http://radio.pw-sat.pl/signUp)) and then ([sign in](http://radio.pw-sat.pl/signIn)) on our service dedicated for radio amateurs.
 2. [Download PW-Sat2 Ground Station Desktop Application](http://radio.pw-sat.pl/communication/desktopsoftware) for your platform and [[install/run|Installation-guide]] it
 3. [Download credentials](http://radio.pw-sat.pl/communication/yourcredentials) for your account and load them in the desktop application ([[Account section|Credentials-loading]])
-4. Make sure that you have installed all needed drivers for your SDR receiver (e.g. Funcube Pro+ should work out of the box, see details in next step). 
+4. Make sure that you have installed all needed drivers for your SDR receiver if needed (e.g. Funcube Pro+ should work out of the box, see details in next step). 
 5. **[[Run selected Signal source|Signal-source]]** in Ground Station Application. Keep signal source window open so it can deliver I/Q data to demodulator. Go to next step.
 
 6. **[[Run Demodulator|Demodulator-decoder]]** - choose symbol rate (see [[how to determine current symbol rate|Current-symbol-rate]]). Keep demodulator window open so it can decode I/Q data and deliver decoded frames to main window. Go to next step.
