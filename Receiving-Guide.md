@@ -11,7 +11,7 @@ We would like to invite worldwide radio amateur community to contribute to missi
     3. [[Credentials loading|Credentials-loading]]
     3. [[Signal sources|Signal-source]]
     4. [[Demodulator/decoder|Demodulator-decoder]]
-    5. [[Received frames list|Received-frames-list]]
+    5. [[Received frames list|Received-frames-list-and-".frames"-files]]
     6. [[Cloud upload|Cloud-uploader]]
     7. [[Troubleshooting|Troubleshooting]]
     8. [[Alternative ways|Alternative-ways]]
