@@ -9,7 +9,7 @@ Build for supported platforms are available on our [wepbage](http://radio.pw-sat
 Currently we support (and test on):
 * Ubuntu 16.04 - 18.04
 * Debian Stable, Testing
-* Arch (version?)
+* Arch
 
 However the application is expected to work on most of Linux distros.
 
