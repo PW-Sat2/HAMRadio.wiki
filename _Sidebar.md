@@ -15,6 +15,6 @@
    * [[Cloud upload|Cloud-uploader]]
    * [[Troubleshooting|Troubleshooting]]
    * [[Alternative ways|Alternative-ways]]
-* **[[Testing your ground station|Testing-your-ground-station]]**
+   * [[Testing your ground station|Testing-your-ground-station]]
 * **[[Cloud service|Cloud-service-(radio.pw-sat.pl)]]**
 * **[[FAQ|FAQ]]**
