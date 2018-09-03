@@ -20,7 +20,6 @@ It's also the case when server id down or your internet connection doesn't work.
 
 ## Important information on re-generating credentials
 
-Each time you re-generate (download) credentials from [webpage](http://radio.pw-sat.pl/communication/yourcredentials) you have to load them again in application - just push "**Load credentials from file**" and select new file.
-
+Each time you re-generate (download) credentials from [webpage](http://radio.pw-sat.pl/communication/yourcredentials) you have to load them again in application - just push "**Load credentials from file**" and select new file. Credentials are loaded into application immediately - no restart is needed.
 
 
