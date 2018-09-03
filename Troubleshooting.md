@@ -1,3 +1,10 @@
+### Application logs
+
+Each time the application runs it creates a log file in `logs` directory:   
+
+![image](https://user-images.githubusercontent.com/6267528/44951300-769f1d00-ae61-11e8-8ebc-59a935268af7.png)   
+   
+
 ### Funcube Dongle Pro+ source is not launching on Arch
 
 Run the software in terminal:
