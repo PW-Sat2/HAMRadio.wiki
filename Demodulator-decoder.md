@@ -11,6 +11,6 @@ It can be run from main application window:
 
 * If you have [[signal source|Signal-source]] running you should see moving waterfall. **Satellite signal center frequency should be at center frequency of the waterfall.** If it's not so, trim frequency in your signal source.
 
-* **Choose proper symbol rate**. Default symbol rate is 1200, however it can be changes by the PW-Sat2 Operation Team on demand by a telecommand. Lear more [[how to determine current symbol rate|Current-symbol-rate]].
+* **Choose proper symbol rate**. Default symbol rate is 1200 Bd, however it can be changes by the PW-Sat2 Operation Team on demand by a telecommand. Lear more [[how to determine current symbol rate|Current-symbol-rate]].
 
 ![image](https://user-images.githubusercontent.com/6267528/44960730-e0243780-af04-11e8-8641-7d9f1f82f817.png)
