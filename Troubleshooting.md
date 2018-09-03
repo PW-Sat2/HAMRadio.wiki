@@ -1,5 +1,8 @@
+### Funcube Dongle Pro+ source is not launching on Arch
 
-### RTL-SDR source is now launching
+Try running application with superuser privileges (root).
+
+### RTL-SDR source is not launching
 1. Run the software in terminal:
 ```
 ./PW-Sat2_Ground_Station
