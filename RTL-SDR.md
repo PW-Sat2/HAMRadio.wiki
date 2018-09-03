@@ -8,5 +8,5 @@
 * AGC is turned off
 * Sample rate of the RTL-SDR is fixed at 960 kbps, then it is decimate by a factor of 5
 
-GnuRadio Companion flow graph: 
+### GnuRadio Companion flow graph: 
 ![image](https://user-images.githubusercontent.com/6267528/44983737-852d2780-af7a-11e8-9e2c-cd102562abf6.png)
