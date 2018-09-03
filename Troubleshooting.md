@@ -1,4 +1,4 @@
-## Table of contents
+### Table of contents
 
 1. [[Application logs|Troubleshooting#application-logs]]
 2. [[Funcube Dongle Pro+ source is not launching on Arch|Troubleshooting#funcube-dongle-pro-source-is-not-launching-on-arch]]
