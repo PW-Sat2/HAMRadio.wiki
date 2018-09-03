@@ -21,6 +21,13 @@ Toggling button again to auto-upload will send all not uploaded frames from the 
 * Upload error:   
 ![image](https://user-images.githubusercontent.com/6267528/44990126-5457ed00-af90-11e8-8323-ded0de0bba8f.png)   
 
+## See uploaded frames in cloud service
+
+Each successfully uploaded frame has blue cloud icon and `UUID` identifier. Your can click either on cloud icon or `UUID` label to see frame on http://radio.pw-sat.pl server. Frames labeled as "Telemetry" (green label) are parsed on server side:
+
+![image](https://user-images.githubusercontent.com/6267528/44990791-7bafb980-af92-11e8-8dca-cf20c5663369.png)
+
+
 ## Upload errors
 
 * Check if http://radio.pw-sat.pl/ site is available. If not - your received frames are always automatically stored in `.frames` file, you can [[load the file|Received-frames-list-and-".frames"-files#loading-saved-frames-file]] and upload it when service/internet connection is available.
