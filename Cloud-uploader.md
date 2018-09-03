@@ -27,7 +27,6 @@ Toggling button again to auto-upload will send all not uploaded frames from the 
 * If errors occurred check status of your [[credentials (if authentication on server is successful)|Credentials-loading]]. In case of problem re-generate & download new credentials and load them again.
 
 * Frames with upload errors are not re-uploaded automatically - you have to manually push button "Re-upload failed". It will upload on frames with upload errors.   
-    
 ![image](https://user-images.githubusercontent.com/6267528/44990593-cc72e280-af91-11e8-874d-eaed29f6fec8.png)
 
 
