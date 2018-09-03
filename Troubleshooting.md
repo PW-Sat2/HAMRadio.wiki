@@ -1,6 +1,28 @@
 ### Funcube Dongle Pro+ source is not launching on Arch
 
-Try running application with superuser privileges (root).
+Run the software in terminal:
+```
+./PW-Sat2_Ground_Station
+```
+
+If you see similar problem with access to `audio_alsa_source`:
+```
+/home/gregg/pwsat/test/ham_app/pw-sat2-gs/main/app/../grc_linux/grc_part -s "fcd+"
+Funcube Dongle Plus
+Traceback (most recent call last):
+  File "grc_part.py", line 46, in <module>
+  File "grc/source/funcube_source/funcube_source.py", line 281, in main
+  File "grc/source/funcube_source/funcube_source.py", line 195, in __init__
+  File "fcdproplus/fcdproplus_swig.py", line 105, in make
+RuntimeError: audio_alsa_source
+[8981] Failed to execute script grc_part
+```
+
+Try running application with superuser privileges (root):
+
+```
+sudo ./PW-Sat2_Ground_Station
+```
 
 ### RTL-SDR source is not launching
 1. Run the software in terminal:
