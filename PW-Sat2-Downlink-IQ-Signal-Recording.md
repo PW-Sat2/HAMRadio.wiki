@@ -12,10 +12,10 @@ Transmission symbol rate: 1200 Bd
 
 ### Sample files with different symbol rates
 
-* [Download 1200.iq (54.5 MB)](http://collectd.titan.gajoch.pl/recordings/1200.iq.iq)
-* [Download 2400.iq (38.3 MB)](http://collectd.titan.gajoch.pl/recordings/2400.iq.iq)
-* [Download 4800.iq (36.2 MB)](http://collectd.titan.gajoch.pl/recordings/4800.iq.iq)
-* [Download 9600.iq (41.5 MB)](http://collectd.titan.gajoch.pl/recordings/9600.iq.iq)
+* [Download 1200.iq (54.5 MB)](http://collectd.titan.gajoch.pl/recordings/1200.iq)
+* [Download 2400.iq (38.3 MB)](http://collectd.titan.gajoch.pl/recordings/2400.iq)
+* [Download 4800.iq (36.2 MB)](http://collectd.titan.gajoch.pl/recordings/4800.iq)
+* [Download 9600.iq (41.5 MB)](http://collectd.titan.gajoch.pl/recordings/9600.iq)
 
 Parameters of the files:
 ```
