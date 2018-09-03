@@ -11,7 +11,7 @@
 
 6. **[[Run Demodulator|Demodulator-decoder]]** - choose symbol rate (see [[how to determine current symbol rate|Current-symbol-rate]]). Keep demodulator window open so it can decode I/Q data and deliver decoded frames to main window. Go to next step.
 
-7. Decoded frames should appear in [[frames list|Received-frames-list]] in main window.
+7. Decoded frames should appear in [[frames list|Received-frames-list-and-".frames"-files]] in main window.
 8. By default received frames will be uploaded to [[cloud|Cloud-uploader]]. Each uploaded frame has its own UUID - click a link to view frame in the cloud. Telemetry frames are automatically decoded on server (cloud) side.  
 ![image](https://user-images.githubusercontent.com/6267528/44866024-48b0b180-ac84-11e8-90b2-86f6b3cd47ff.png)
 
