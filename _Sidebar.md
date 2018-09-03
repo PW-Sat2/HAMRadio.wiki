@@ -14,4 +14,5 @@
    * [[Cloud upload|Cloud-uploader]]
    * [[Troubleshooting|Troubleshooting]]
    * [[Alternative ways|Alternative-ways]]
+* **[[Cloud service|Cloud-service-(radio.pw-sat.pl)]]
 * **[[FAQ|FAQ]]**
