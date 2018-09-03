@@ -14,7 +14,7 @@ In main window go to tab "Signal source", choose proper source and click "Run so
 ![image](https://user-images.githubusercontent.com/6267528/44956711-bc430080-aec8-11e8-8ddc-ef9b6ff46c6d.png)
 
 * **Funcube Dongle Pro+**
-* **[[RTL-SDR|RTL-SDR]]** - to use RTL-SDR with PW-Sat2 application it must be [[accessible from normal user|Troubleshooting#rtl-sdr-source-is-now-launching]].
+* **[[RTL-SDR|RTL-SDR]]** - to use RTL-SDR with PW-Sat2 application it must be [[accessible from normal user|Troubleshooting#rtl-sdr-source-is-not-launching]].
 
 * **Pluto SDR**
 * **Line in (SSB)** - _available soon_
