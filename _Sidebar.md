@@ -14,7 +14,7 @@
    * [[Received frames list|Received-frames-list-and-".frames"-files]]
    * [[Cloud upload|Cloud-uploader]]
    * [[Troubleshooting|Troubleshooting]]
-   * [[Alternative ways|Alternative-ways]]
    * [[Testing your ground station|Testing-your-ground-station]]
+   * [[Alternative ways|Alternative-ways]]
 * **[[Cloud service|Cloud-service-(radio.pw-sat.pl)]]**
 * **[[FAQ|FAQ]]**
