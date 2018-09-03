@@ -6,6 +6,11 @@ Build for supported platforms are available on our [wepbage](http://radio.pw-sat
 
 #### Supported platforms
 
+Currently we support (and test on):
+* Ubuntu 16.04 - 18.04
+* Debian Stable, Testing
+* Arch (version?)
+
 #### Running
 
 1. Download file for your platform and extract files from archive - it should contain files and folders like in following picture:   
