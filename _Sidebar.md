@@ -3,15 +3,15 @@
 * **[[Downlink parameters|Downlink-parameters]]**
 * **[[Downlink messages|Downlink-messages]]**
 * **[[Receiving Guide|Receiving-Guide]]**
-   * **[[Quick Start Guide|Quick-Start-Guide]]**
-   * **[[PW-Sat2 Ground Station Software Guide|PW-Sat2-Ground-Station-Software]]**
-   * **[[General architecture and data flow|General-architecture-and-data-flow]]**
-   * **[[Installation guide|Installation-guide]]**
-   * **[[Credentials loading|Credentials-loading]]**
-   * **[[Signal sources|Signal-source]]**
-   * **[[Demodulator/decoder|Demodulator-decoder]]**
-   * **[[Received frames list|Received-frames-list]]**
-   * **[[Cloud upload|Cloud-uploader]]**
-   * **[[Troubleshooting|Troubleshooting]]**
-   * **[[Alternative ways|Alternative-ways]]**
+   * [[Quick Start Guide|Quick-Start-Guide]]
+   * [[PW-Sat2 Ground Station Software Guide|PW-Sat2-Ground-Station-Software]]
+   * [[General architecture and data flow|General-architecture-and-data-flow]]
+   * [[Installation guide|Installation-guide]]
+   * [[Credentials loading|Credentials-loading]]
+   * [[Signal sources|Signal-source]]
+   * [[Demodulator/decoder|Demodulator-decoder]]
+   * [[Received frames list|Received-frames-list]]
+   * [[Cloud upload|Cloud-uploader]]
+   * [[Troubleshooting|Troubleshooting]]
+   * [[Alternative ways|Alternative-ways]]
 * **[[FAQ|FAQ]]**
