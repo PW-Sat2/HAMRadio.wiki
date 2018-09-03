@@ -29,7 +29,7 @@ Frames should show up on the list with timestamps of reception.
 
 ## Format of `.frames` file
 
-The files are saved as CSV.
+Data in files are saved as CSV.
 
 * First column contains date of frame reception/transmission (2017-11-24_23:58:46:618861) - in a pythonic way `datetime.now().strftime("%Y-%m-%d_%H:%M:%S:%f")`
 * Second column - single letter noting direction of transmission: `U` (uplink) or `D` (downlink)
