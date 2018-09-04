@@ -5,7 +5,7 @@ Parameters of the file:
 Filename: session_4_1200.iq
 Center frequency of recording: 435.295 MHz
 PW-Sat2 signal frequency: 435.275 MHz
-Frequency offset to be set in I/Q file source: -200000 Hz
+Frequency offset to be set in I/Q file source: -20000 Hz
 Sample rate: 192 ksps
 Transmission symbol rate: 1200 Bd
 ```
@@ -21,7 +21,7 @@ Parameters of the files:
 ```
 Center frequency of recording: 435.305 MHz
 PW-Sat2 signal frequency: 435.275 MHz
-Frequency offset to be set in I/Q file source: -300000 Hz
+Frequency offset to be set in I/Q file source: -30000 Hz
 Sample rate: 192 ksps
 ```
 
