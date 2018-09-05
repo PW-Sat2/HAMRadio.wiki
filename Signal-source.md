@@ -11,7 +11,7 @@ Signal source module aims to deliver I/Q data for demodulator. There are numerou
 * **Funcube Dongle Pro+** - on Arch you have to [[run the app with sudo|Troubleshooting#funcube-dongle-pro-source-is-not-launching-on-arch]].
 * **[[RTL-SDR|RTL-SDR]]** - to use RTL-SDR with PW-Sat2 application it must be [[accessible from normal user|Troubleshooting#rtl-sdr-source-is-not-launching]].
 
-* **Pluto SDR**
+* **Pluto SDR** - make sure that operating system has connected to Pluto's network adapter (especially on Debian).
 * **[[Audio in (SSB - USB)|Audio-in-(SSB---USB)]]**
    
 ### Windows
