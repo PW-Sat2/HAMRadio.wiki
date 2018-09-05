@@ -1,4 +1,4 @@
-SDR [[signal sources|Signal-source]] (like FCD+, RTL-SDR, etc.) have implemented functionality of Doppler shift compensation with help of [GPredict software](http://gpredict.oz9aec.net/) (available for Linux and Windows operating systems).
+SDR [[signal sources|Signal-source]] (like FCD+, RTL-SDR, etc.) have built-in functionality of Doppler shift compensation with help of [GPredict software](http://gpredict.oz9aec.net/) (available for Linux and Windows operating systems).
 
 # Principle of operation
 
