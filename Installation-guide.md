@@ -6,12 +6,12 @@ Build for supported platforms are available on our [wepbage](http://radio.pw-sat
 
 #### Supported platforms
 
-Currently we support (and test on):
+Currently we support (and test on) 64-bit:
 * Ubuntu 16.04 - 18.04
 * Debian Stable, Testing
 * Arch
 
-However the application is expected to work on most of Linux distros.
+However the application is expected to work on most of 64-bit Linux distros.
 
 #### Running
 
@@ -33,4 +33,24 @@ cd pw-sat2-gs
 
 
 ### Windows
-_coming soon_
+
+#### Supported platforms
+
+The application is tested on Windows 10 64-bit.
+
+#### Running
+
+1. Download file for your platform and extract files from archive - it should contain files and folders like in following picture:   
+
+![image](https://user-images.githubusercontent.com/6267528/45100810-6cfc0a80-b12a-11e8-9657-b6783a3c4c84.png)
+
+2. Run a file `Run_PW-Sat2_Ground_Station.vss` by a double-click. Accept following window:
+
+![image](https://user-images.githubusercontent.com/6267528/45100841-8309cb00-b12a-11e8-80fd-6042ecd8b17c.png)
+
+After a while main window of applications is expected to show up.
+
+3. When demodulator or signal source is opened for first time you have to grant access to use ZeroMQ:
+
+![image](https://user-images.githubusercontent.com/6267528/45101157-278c0d00-b12b-11e8-9853-611fb9e945ed.png)
+
