@@ -10,9 +10,10 @@ In most cases it's sufficient to leave an entry field empty and accept window by
 3. After accepting pop-up a new window should appear:   
 ![image](https://user-images.githubusercontent.com/6267528/45095000-38ce1d00-b11d-11e8-98e3-5d97e111a209.png)
    * If proper audio source is chosen you should see similar plot
-   * Adjust "Frequency below downlink (Hz)" according to your radio settings
+   * Adjust "Frequency below downlink (Hz)" according to your radio demodulator settings
    * Adjust volume to clearly see difference between 'signal' and 'no signal'
 
+4. Run [[Demodulator|Demodulator-decoder]]
 
 ## Recording devices
 
@@ -55,7 +56,10 @@ sysdefault:CARD=I82801AAICH
 
 ## Analog radio
 
-1. In your oper
 
-## Usage
+## SDR (not directly supported in PW-Sat2 Ground Station Software)
+
+1. Use software like SDR# suitable for your SDR
+2. Configure it for SSB-USB demodulation
+3. You may use software like [Virtual Audio Cable](https://www.vb-audio.com/Cable/) to direct demodulation software audio output into virtual audio input device
 
