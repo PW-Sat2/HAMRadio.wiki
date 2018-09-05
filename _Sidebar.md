@@ -10,6 +10,7 @@
    * [[Installation guide|Installation-guide]]
    * [[Credentials loading|Credentials-loading]]
    * [[Signal sources|Signal-source]]
+   * [[Doppler shift compensation|Doppler-shift-compensation]]
    * [[Demodulator/decoder|Demodulator-decoder]]
    * [[Received frames list|Received-frames-list-and-".frames"-files]]
    * [[Cloud upload|Cloud-uploader]]
