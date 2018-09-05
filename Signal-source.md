@@ -56,7 +56,7 @@ _available soon_
 
 ## Backup I/Q data
 
-All signal sources (but IQ File Source) save received IQ data to `iq_data_from_current_session` file. The file is **overwritten** each time a signal source is launched. ([[IQ files spec|I-Q-files-format]])
+All signal sources (but IQ File Source) save IQ data to `iq_data_from_current_session` file. Saved I/Q data are after frequency correction (zero-frequency is PW-Sat2 frequency). The file is **overwritten** each time a signal source is launched. ([[IQ files spec|I-Q-files-format]])
 
 ## Troubleshooting 
 
