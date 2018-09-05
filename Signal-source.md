@@ -34,10 +34,15 @@ There are separate settings for SDR center frequency and PW-Sat2 frequency to ge
 ![image](https://user-images.githubusercontent.com/6267528/45085423-f39bf200-b100-11e8-8afc-54ea7011d2ea.png)
 
 **① SDR Center Frequency (Hz)** - set it lower or higher than PW-Sat2 Frequency   
+    
 **② PW-Sat2 Frequency (Hz)** - set it to [[PW-Sat2 downlink frequency|Downlink-parameters]]   
+    
 **③ Doppler correction (Hz)** - see [[Doppler shift compensation|Doppler-shift-compensation]]   
+    
 **④ Center PW-Sat2 Frequency (with Doppler correction) (Hz)** - it's ② + ③   
-**⑤ Center frequency on waterfall is "Current PW-Sat2 Frequency (with Doppler correction)"** - "zero" frequency on waterfall is ② + ③
+   
+**⑤ Center frequency on waterfall is "Current PW-Sat2 Frequency (with Doppler correction)"** - "zero" frequency on waterfall is ② + ③   
+   
    
 Satellite signal's center frequency should be at center frequency of waterfall in signal source, like in this image:   
     
