@@ -57,7 +57,7 @@ sysdefault:CARD=I82801AAICH
 ## Analog radio
 
 
-## SDR (not directly supported in PW-Sat2 Ground Station Software)
+## Not-direct SDR support
 
 1. Use software like SDR# suitable for your SDR
 2. Configure it for SSB-USB demodulation
