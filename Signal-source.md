@@ -12,14 +12,13 @@ Signal source module aims to deliver I/Q data for demodulator. There are numerou
 * **[[RTL-SDR|RTL-SDR]]** - to use RTL-SDR with PW-Sat2 application it must be [[accessible from normal user|Troubleshooting#rtl-sdr-source-is-not-launching]].
 
 * **Pluto SDR**
-* **Line in (SSB)** - _available soon_
-
+* **[[Audio in (SSB - USB)|Audio-in-(SSB---USB)]]**
+   
 ### Windows
 
 * **Recorded I/Q files**
-* **RTL-SDR**
-* **Funcube Dongle Pro+** - soon
-* **Line in (SSB)** - soon
+* **RTL-SDR** - follow [RTL-SDR QSG](https://www.rtl-sdr.com/rtl-sdr-quick-start-guide/) to install drivers
+* **[[Audio in (SSB - USB)|Audio-in-(SSB---USB)]]**
 
 
 ## Running
