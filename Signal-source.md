@@ -73,6 +73,3 @@ and click 'Run source' to see error message/exception.
 
 All signal sources are generated from GnuRadio Companion flow graphs, freezed by Pyinstaller and run from the main app.
 GnuRadio Companion flow graphs for all signal sources are [available in our repository](https://github.com/PW-Sat2/GSControl/tree/master/gnuradio/downlink/source).
-
-Example of flow graph for FCD+:
-![image](https://user-images.githubusercontent.com/6267528/44938164-7af20a00-ad7d-11e8-9b56-6f200d3e0d67.png)
