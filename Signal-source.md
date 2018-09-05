@@ -1,11 +1,6 @@
 ## About
 Signal source module aims to deliver I/Q data for demodulator. There are numerous supported signal sources. For each type of the source there are provided controls for parameters tuning.
 
-## Running
-In main window go to tab "Signal source", choose proper source and click "Run source". It might take a while to show window with a signal source.
-
-![image](https://user-images.githubusercontent.com/6267528/44937758-2483cc00-ad7b-11e8-9c3e-94f869164d18.png)
-
 ## Available sources
 
 ### Linux
@@ -26,6 +21,12 @@ In main window go to tab "Signal source", choose proper source and click "Run so
 * **Funcube Dongle Pro+** - soon
 * **Line in (SSB)** - soon
 
+
+## Running
+In main window go to tab "Signal source", choose proper source and click "Run source". It might take a while to show window with a signal source.
+
+![image](https://user-images.githubusercontent.com/6267528/44937758-2483cc00-ad7b-11e8-9c3e-94f869164d18.png)
+
 ## Software Defined Radio sources
 SDR center frequency is set to "PW-Sat2 Frequency" + "Frequency Offset" to get rid of [DC spike](https://ukhas.org.uk/_media/guides:sdr3.png). Since rest of the software (i.e. [[Demodulator|Demodulator-decoder]]) expects PW-Sat2 signal at center frequency, [Frequency Xlating FIR Filter](http://blog.sdr.hu/grblocks/xlating-fir.html) GRC block is used in order to get rid of introduced "Frequency Offset".   
    
@@ -37,6 +38,11 @@ Satellite signal's center frequency should be at center frequency of waterfall i
 ## SSB signal source
 
 _available soon_
+
+
+## Backup I/Q data
+
+All signal sources (but IQ File Source) save received IQ data to `iq_data_from_current_session` file. The file is **overwritten** each time a signal source is launched. ([[IQ files spec|I-Q-files-format]])
 
 ## Troubleshooting 
 
