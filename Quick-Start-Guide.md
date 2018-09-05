@@ -7,12 +7,13 @@
 2. [Download PW-Sat2 Ground Station Desktop Application](http://radio.pw-sat.pl/communication/desktopsoftware) for your platform and [[install/run|Installation-guide]] it
 3. [Download credentials](http://radio.pw-sat.pl/communication/yourcredentials) for your account and load them in the desktop application ([[Account section|Credentials-loading]])
 4. Make sure that you have installed all needed drivers for your SDR receiver if needed (e.g. Funcube Pro+ should work out of the box, see details in next step). 
-5. **[[Run selected Signal source|Signal-source]]** in Ground Station Application. Keep signal source window open so it can deliver I/Q data to demodulator. Go to next step.
+5. Take care of [[Doppler shift compensation|Doppler-shift-compensation]].
+6. **[[Run selected Signal source|Signal-source]]** in Ground Station Application. Keep signal source window open so it can deliver I/Q data to demodulator. Go to next step.
 
-6. **[[Run Demodulator|Demodulator-decoder]]** - choose symbol rate (see [[how to determine current symbol rate|Current-symbol-rate]]). Keep demodulator window open so it can decode I/Q data and deliver decoded frames to main window. Go to next step.
+7. **[[Run Demodulator|Demodulator-decoder]]** - choose symbol rate (see [[how to determine current symbol rate|Current-symbol-rate]]). Keep demodulator window open so it can decode I/Q data and deliver decoded frames to main window. Go to next step.
 
-7. Decoded frames should appear in [[frames list|Received-frames-list-and-".frames"-files]] in main window.
-8. By default received frames will be uploaded to [[cloud|Cloud-uploader]]. Each uploaded frame has its own UUID - click a link to view frame in the cloud. Telemetry frames are automatically decoded on server (cloud) side.  
+8. Decoded frames should appear in [[frames list|Received-frames-list-and-".frames"-files]] in main window.
+9. By default received frames will be uploaded to [[cloud|Cloud-uploader]]. Each uploaded frame has its own UUID - click a link to view frame in the cloud. Telemetry frames are automatically decoded on server (cloud) side.  
 ![image](https://user-images.githubusercontent.com/6267528/44866024-48b0b180-ac84-11e8-90b2-86f6b3cd47ff.png)
 
 ### Video Guide
