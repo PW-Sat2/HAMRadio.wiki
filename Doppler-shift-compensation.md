@@ -27,10 +27,15 @@ Close the window clicking OK button.
 
 ![image](https://user-images.githubusercontent.com/6267528/45090013-55168d80-b10e-11e8-815f-cca87eebd42c.png)   
 
-5. 
+5. Configure "Radio control" window:   
    
-![image](https://user-images.githubusercontent.com/6267528/45090537-e63a3400-b10f-11e8-9283-84176eb09d7f.png)
-
-
-
+![image](https://user-images.githubusercontent.com/6267528/45090537-e63a3400-b10f-11e8-9283-84176eb09d7f.png)   
+   
+**① Set PW-Sat2 frequency:** `435.275 MHz` - it must be strictly 435.275 MHz because [[signal sources|Signal-source]] works assuming this frequency in GPredict is set. Otherwise Doppler correction will be incorrect!    
+   
+**②** Set from dropdown list 'radio' defined in 3rd step. Make sure that you have launched signal source. Then click "Engage" button.   
+   
+**③** In Target section select PW-Sat2 and click "Track". (Make sure that you have loaded [[PW-Sat2 TLE|Orbit-and-Tracking-(TLE)#tle-data]])   
+    
+**④** Compare Doppler indication in GPredict Radio Control and Signal source window. Should be the same and update in 1 s rate.
 
