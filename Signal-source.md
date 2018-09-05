@@ -28,11 +28,20 @@ In main window go to tab "Signal source", choose proper source and click "Run so
 ![image](https://user-images.githubusercontent.com/6267528/44937758-2483cc00-ad7b-11e8-9c3e-94f869164d18.png)
 
 ## Software Defined Radio sources
-SDR center frequency is set to "PW-Sat2 Frequency" + "Frequency Offset" to get rid of [DC spike](https://ukhas.org.uk/_media/guides:sdr3.png). Since rest of the software (i.e. [[Demodulator|Demodulator-decoder]]) expects PW-Sat2 signal at center frequency, [Frequency Xlating FIR Filter](http://blog.sdr.hu/grblocks/xlating-fir.html) GRC block is used in order to get rid of introduced "Frequency Offset".   
+
+There are separate settings for SDR center frequency and PW-Sat2 frequency to get rid of [DC spike](https://ukhas.org.uk/_media/guides:sdr3.png). Since rest of the software (i.e. [[Demodulator|Demodulator-decoder]]) expects PW-Sat2 signal at center frequency, [Frequency Xlating FIR Filter](http://blog.sdr.hu/grblocks/xlating-fir.html) GRC block is used in order to get rid of introduced offset.
+
+![image](https://user-images.githubusercontent.com/6267528/45085423-f39bf200-b100-11e8-8afc-54ea7011d2ea.png)
+
+**① SDR Center Frequency (Hz)** - set it lower or higher than PW-Sat2 Frequency   
+**② PW-Sat2 Frequency (Hz)** - set it to [[PW-Sat2 downlink frequency|Downlink-parameters]]   
+**③ Doppler correction (Hz)** - see [[Doppler shift compensation|Doppler-shift-compensation]]   
+**④ Center PW-Sat2 Frequency (with Doppler correction) (Hz)** - it's ② + ③   
+**⑤ Center frequency on waterfall is "Current PW-Sat2 Frequency (with Doppler correction)"** - "zero" frequency on waterfall is ② + ③
    
 Satellite signal's center frequency should be at center frequency of waterfall in signal source, like in this image:   
     
-![image](https://user-images.githubusercontent.com/6267528/44960477-9d606080-af00-11e8-8a75-074f69b8c46c.png)
+![image](https://user-images.githubusercontent.com/6267528/45086320-247d2680-b103-11e8-99c3-6d5de60d63ab.png)
 
 
 ## SSB signal source
