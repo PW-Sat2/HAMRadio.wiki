@@ -50,7 +50,7 @@ Satellite signal's center frequency should be at center frequency of waterfall i
 
 ## SSB signal source
 
-_available soon_
+Audio in signal source takes upper sideband demodulated signal from system audio recording device. This option is suitable for analog radio receivers with SSB-USB demodulator connected to PC via audio line in. See [[Audio in (SSB USB)|Audio-in-(SSB---USB)]] for more details.
 
 
 ## Backup I/Q data
