@@ -6,10 +6,10 @@ Default symbol rate of the PW-Sat2 is 1200 Bd, however the PW-Sat2 Operation Tea
 
 It's necessary to choose proper symbol rate in [[Demodulator|Demodulator-decoder]]. There are several ways to figure out current symbol rate as described below.
 
-### Twitter announcements
+## Twitter announcements
 Our team will post a twitt each time we'll change symbol rate - [follow our profile @PW-Sat2](https://twitter.com/PWSat2). However, the satellite performs daily power-cycle (every 23 h) and sets its symbol rate to default one, i.e. 1200 Bd.
 
-### Signal spectrum
+## Signal spectrum
 
 * 1200 Bd   
    
