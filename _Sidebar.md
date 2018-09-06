@@ -5,7 +5,6 @@
 * **[[Downlink messages|Downlink-messages]]**
 * **[[Receiving Guide|Receiving-Guide]]**
    * [[Quick Start Guide|Quick-Start-Guide]]
-   * [[PW-Sat2 Ground Station Software Guide|PW-Sat2-Ground-Station-Software]]
    * [[General architecture and data flow|General-architecture-and-data-flow]]
    * [[Installation guide|Installation-guide]]
    * [[Credentials loading|Credentials-loading]]
