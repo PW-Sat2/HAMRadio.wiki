@@ -16,7 +16,7 @@ Once credentials are loaded properly and authentication on server is successful 
 
 If credentials are wrong or obsolete the application shows problem with authentication:
 ![image](https://user-images.githubusercontent.com/6267528/44984215-3ed8c800-af7c-11e8-8e9c-93d02a9b4a96.png)   
-It's also the case when server id down or your internet connection doesn't work.
+It's also the case when server is down or your internet connection doesn't work.
 
 ## Important information on re-generating credentials
 
