@@ -15,7 +15,7 @@ However the application is expected to work on most of 64-bit (amd64) Linux dist
 
    
    
-If you're unsure on your OS architecture simply use `arch` command in terminal to determine if you're running OS with `amd64` architecture.
+If you're unsure on your OS architecture use `arch` command in terminal to determine if you're running OS with `amd64` architecture.
    
 
 #### Running
