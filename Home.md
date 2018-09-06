@@ -2,7 +2,7 @@
 
 Please have a look at our [[Quick Start Guide]] for the basic guide on how to setup and use `PW-Sat2 Ground Station Desktop Application`.
 
-![pw07-wersja-monochromatyczna](https://user-images.githubusercontent.com/8562400/45177811-487c5d00-b214-11e8-8008-54d7c45632d7.png)
+![pwsat2_background](https://user-images.githubusercontent.com/8562400/45184754-36a4b500-b228-11e8-96ca-dd1bb1298c15.jpg)
 
 # Dear testers
 **Test server is located at `http://titan.gajoch.pl:9090`, not `http://radio.pw-sat.pl`.**
