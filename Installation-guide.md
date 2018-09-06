@@ -6,12 +6,17 @@ Build for supported platforms are available on our [wepbage](http://radio.pw-sat
 
 #### Supported platforms
 
-Currently we support (and test on) 64-bit:
+Currently we support (and test on) 64-bit (amd64):
 * Ubuntu 16.04 - 18.04
 * Debian Stable, Testing
-* Arch
+* Arch   
+    
+However the application is expected to work on most of 64-bit (amd64) Linux distros.
 
-However the application is expected to work on most of 64-bit Linux distros.
+   
+   
+If you're unsure on your OS architecture simply use `arch` command in terminal to determine if you're running OS with `amd64` architecture.
+   
 
 #### Running
 
@@ -30,7 +35,6 @@ In case of any problem run `PW-Sat2_Ground_Station` in terminal to see debug out
 cd pw-sat2-gs
 ./PW-Sat2_Ground_Station
 ```
-
 
 ### Windows
 
