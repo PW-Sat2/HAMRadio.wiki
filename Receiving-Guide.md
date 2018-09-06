@@ -1,5 +1,5 @@
 ## About
-We would like to invite worldwide radio amateur community to contribute to mission of our satellite. Every received frame, IQ recording or just information about presence of signal will be greatly welcomed. To simplify the process of receiving, decoding, parsing and data collection we prepared dedicated **PW-Sat2 Ground Station Software** for receiving and decoding along with **a cloud-based service** for data collection.
+We would like to invite worldwide radio amateur community to contribute to mission of our satellite. Every received frame, IQ recording or just information about presence of signal will be greatly welcomed. To simplify the process of receiving, decoding, parsing and data collection we prepared dedicated **PW-Sat2 Ground Station Application** for receiving and decoding along with **a cloud-based service** for data collection.
 
 
 ## Table of contents 
