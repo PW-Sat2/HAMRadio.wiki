@@ -1,6 +1,6 @@
 # Welcome to the PW-Sat2 HAM Radio wiki!
 
-Please have a look at our --> [[Quick Start Guide]] <-- for the basic guide on how to setup and use      `PW-Sat2 Ground Station Desktop Application`.
+Please have a look at our --> [[Quick Start Guide]] <-- for the basic guide on how to setup and use <br>`PW-Sat2 Ground Station Desktop Application`.
 
 ![pwsat2_background](https://user-images.githubusercontent.com/8562400/45184754-36a4b500-b228-11e8-96ca-dd1bb1298c15.jpg)
 
