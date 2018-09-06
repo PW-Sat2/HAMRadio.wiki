@@ -7,4 +7,7 @@
 
 ## TLE data
 
-Link to TLE data (for Orbitron, GPredict, etc.): 
+Link to TLE data (for Orbitron, GPredict, etc.): [TBD]
+
+## Useful links
+* [Why is there so much TLE confusion when new Cubesats are launched?](https://www.amsat.org/why-is-there-so-much-tle-confusion-when-new-cubesats-are-launched/)
