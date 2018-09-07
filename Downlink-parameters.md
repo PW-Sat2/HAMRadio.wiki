@@ -13,3 +13,6 @@
 * Antenna gain: 0 dBi
 * Polarization: linear
 * Radiated power (EIRP): 27 dBm
+
+UHF antenna gain pattern:
+![pwsat2_uhf-antenna-gain](https://user-images.githubusercontent.com/8562400/45217810-c9d00000-b2a5-11e8-9f93-02d4c66b1e8b.jpg)
