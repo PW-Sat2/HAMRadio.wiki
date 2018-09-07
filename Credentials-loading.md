@@ -1,10 +1,10 @@
 > Credentials are loaded by the PW-Sat2 Ground Station Application as a zip file and allow you to upload received frames to cloud-based service.
 
 ## Obtaining and loading credentials
-1. **Obtaining credentials**   
+### Obtaining credentials   
 To obtain credentials go to our [cloud service](http://radio.pw-sat.pl/communication/yourcredentials) - but first you have to create an account ([sign up](http://radio.pw-sat.pl/signUp)) and then ([sign in](http://radio.pw-sat.pl/signIn)) to access the page. Download `zip` archive with your credentials.
 
-2. **Run the application and load credentials**   
+### Run the application and load credentials  
 When credentials are not loaded main window of the application looks similarly as in the picture below:
 ![image](https://user-images.githubusercontent.com/6267528/44960555-fb417800-af01-11e8-8c59-870a17e9d411.png)   
    
