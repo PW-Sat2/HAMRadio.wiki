@@ -8,4 +8,4 @@ Modules highlighted in green are parts of PW-Sat2 Ground Station Desktop Applica
 4. Raw frames transferred via ZMQ protocol - [[see details|Data-protocols-parameters#raw-frames-transferred-via-zmq-protocol]]
 5. [[Frame receiver|Received-frames-list-and-".frames"-files]] and [[cloud uploader|Cloud-uploader]] - receives frames from demodulator, saves to `.frames` file and uploads frames to our cloud-based service.
 6. data send via POST requests in json format - [[see details|Data-protocols-parameters#data-send-via-post-requests-in-json-format]]
-7. [[Cloud service|Cloud-uploader]] - available at [http://radio.pw-sat.pl/](radio.pw-sat.pl) - collects frames from radio amateurs and PW-Sat2 Team. It also allows for parsing of [[telemetry frames|Downlink-messages]], exploring data on charts etc.
+7. [[Cloud service|Cloud-uploader]] - available at [radio.pw-sat.pl](http://radio.pw-sat.pl/) - collects frames from radio amateurs and PW-Sat2 Team. It also allows for parsing of [[telemetry frames|Downlink-messages]], exploring data on charts etc.
