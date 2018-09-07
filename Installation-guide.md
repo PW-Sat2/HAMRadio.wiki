@@ -1,6 +1,6 @@
 Build for supported platforms are available on our [wepbage](http://radio.pw-sat.pl/communication/desktopsoftware).
 
-## Linux ![linux-icon_24](https://user-images.githubusercontent.com/8562400/45216658-a73be800-b2a1-11e8-8ac7-099348306505.png)
+# Linux ![linux-icon_24](https://user-images.githubusercontent.com/8562400/45216658-a73be800-b2a1-11e8-8ac7-099348306505.png)
 
 #### Supported platforms
 
@@ -34,7 +34,7 @@ cd pw-sat2-gs
 ./PW-Sat2_Ground_Station
 ```
 
-## Windows ![system-windows-icon_24](https://user-images.githubusercontent.com/8562400/45216689-bb7fe500-b2a1-11e8-9d66-235e54d47b32.png)
+# Windows ![system-windows-icon_24](https://user-images.githubusercontent.com/8562400/45216689-bb7fe500-b2a1-11e8-9d66-235e54d47b32.png)
 
 #### Supported platforms
 
