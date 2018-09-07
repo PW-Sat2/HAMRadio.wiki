@@ -8,7 +8,7 @@
 * Transmission bitrate: **default: 1.2 kbps**, may be higher: see [[more info|Current-symbol-rate]]
 * Scrambling polynomial: x^17 + x^12 + 1 (G3RUH)
 * Protocol: AX.25
-* BPSK data flow:
+* BPSK data flow (additionally there is NRZI coding, not shown):
 ![data-flow-comm](https://user-images.githubusercontent.com/8562400/45218750-fa656900-b2a8-11e8-9f22-a7aa4f826d04.jpg)
 `Raw Data` comes from OBC, packed into frames with [custom format](https://github.com/PW-Sat2/PWSat2OBC/wiki/Frames-format).
 
