@@ -14,6 +14,7 @@
 
 ### Downlink UHF antenna parameters
 * Antenna gain: 0 dBi
+* Type: dipole
 * Polarization: linear
 * Radiated power (EIRP): 27 dBm
 * UHF antenna gain pattern:
