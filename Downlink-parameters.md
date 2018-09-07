@@ -1,6 +1,5 @@
 ### Downlink transmitter parameters
-
-* Transceiver model: ISIS TRXVU Rev.B
+* Transceiver model: (ISIS TRXVU Rev.B)[https://www.isispace.nl/product/isis-uhf-downlink-vhf-uplink-full-duplex-transceiver/]
 * Transmitter frequency: 435.275 MHz
 * Total frequency error: 100 Hz
 * Peak output power: 27 dBm (0.5 W)
@@ -11,7 +10,6 @@
 * Protocol: AX.25
 
 ### Downlink UHF antenna parameters
-
 * Antenna gain: 0 dBi
 * Polarization: linear
 * Radiated power (EIRP): 27 dBm
