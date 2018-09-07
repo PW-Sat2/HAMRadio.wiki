@@ -1,5 +1,4 @@
-## About
-Signal source module aims to deliver I/Q data for demodulator. There are numerous supported signal sources. For each type of the source there are provided controls for parameters tuning.
+> Signal source module aims to deliver I/Q data for demodulator. There are numerous supported signal sources. For each type of the source there are provided controls for parameters tuning.
 
 ## Available sources
 
