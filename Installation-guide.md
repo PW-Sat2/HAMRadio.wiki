@@ -4,16 +4,16 @@ Build for supported platforms are available on our [wepbage](http://radio.pw-sat
 
 #### Supported platforms
 
-Currently we support (and test on) 64-bit (amd64):
+Currently we support (and test on) 64-bit:
 * Ubuntu 16.04 - 18.04
 * Debian Stable, Testing
 * Arch   
     
-However the application is expected to work on most of 64-bit (amd64) Linux distros.
+However the application is expected to work on most of 64-bit Linux distros.
 
    
    
-If you're unsure on your OS architecture use `arch` command in terminal to determine if you're running OS with `amd64` architecture.
+If you're unsure on your OS architecture use `arch` command in terminal to determine if you're running OS with 64-bit architecture.
    
 
 #### Running
