@@ -1,5 +1,5 @@
 Default symbol rate of the PW-Sat2 is 1200 Bd, however the PW-Sat2 Operation Team can set on-demand (by a telecommand) one of the following symbol rates:
-* 1200 Bd (default)
+* **1200 Bd (default)**
 * 2400 Bd
 * 4800 Bd
 * 9600 Bd
