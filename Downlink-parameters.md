@@ -15,4 +15,4 @@
 * Radiated power (EIRP): 27 dBm
 
 UHF antenna gain pattern:
-![pwsat2_uhf-antenna-gain](https://user-images.githubusercontent.com/8562400/45217810-c9d00000-b2a5-11e8-9f93-02d4c66b1e8b.jpg)
+![pwsat2_uhf-antenna-gain](https://user-images.githubusercontent.com/8562400/45218446-ebca8200-b2a7-11e8-814f-4242ee8a7006.jpg)
