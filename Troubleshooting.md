@@ -3,6 +3,7 @@
 1. [[Application logs|Troubleshooting#application-logs]]
 2. [[Funcube Dongle Pro+ source is not launching on Arch|Troubleshooting#funcube-dongle-pro-source-is-not-launching-on-arch]]
 3. [[RTL-SDR source is not launching|Troubleshooting#rtl-sdr-source-is-not-launching]]
+4. [[Signal source - permission denied|Troubleshooting#signal-source---permission-denied]]
 
 
 ### Application logs
@@ -78,4 +79,12 @@ Please fix the device permissions, e.g. by installing the udev rules file rtl-sd
 With the vendor and product ids for your particular dongle.
 6. Make sure that normal user has rights to access the file `/etc/udev/rules.d/20.rtlsdr.rules`
 7. Run `sudo service udev restart` and restart machine
+
+### Signal source - Permission denied
+
+1. Problem:
+```
+/home/sp2zie/pw-sat2-gs/main/app/../grc_linux/grc_part -s "fcd+" Funcube Dongle Plus Xlib: extension "XInputExtension" missing on display ":1.0". Funcube Dongle Pro+ found as: plughw:1,0 Dongle sucessfully initialized Result of Action :+++++ FCDAPP 20.03 Lna gain enabled Mixer gain enabled If gain set to: 0 Set Frequency to: 4.35295e+08 Hz, corrected to: 435295008 Hz iq_data_from_current_session: Permission denied Traceback (most recent call last): File "grc_part.py", line 51, in <module> File "grc/source/funcube_source/funcube_source.py", line 382, in main File "grc/source/funcube_source/funcube_source.py", line 261, in __init__ File "gnuradio/blocks/blocks_swig0.py", line 932, in make RuntimeError: can't open file [2914] Failed to execute script grc_part
+```
+2. Solution: run application in directory where it has rights to create files (or change permissions of current directory).
 
