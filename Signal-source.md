@@ -7,7 +7,7 @@
 * **Recorded I/Q files** - you can choose a file with recorded signal - check [[I/Q files format|I-Q-files-format]]. If center frequency of the I/Q file is not the PW-Sat2 center frequency, there is a frequency offset field (in Hz) where you can specify the actual offset:
 ![image](https://user-images.githubusercontent.com/6267528/44956711-bc430080-aec8-11e8-8ddc-ef9b6ff46c6d.png)
 
-* **Funcube Dongle Pro+** - on Arch you have to [[run the app with sudo|Troubleshooting#funcube-dongle-pro-source-is-not-launching-on-arch]].
+* **[[Funcube Dongle Pro+|Funcube]]** - the device has to be accessible from normal user - follow [[the guide|Funcube]]
 * **[[RTL-SDR|RTL-SDR]]** - to use RTL-SDR with PW-Sat2 application it must be [[accessible from normal user|Troubleshooting#rtl-sdr-source-is-not-launching]].
 
 * **Pluto SDR** - make sure that operating system has connected to Pluto's network adapter (especially on Debian).
