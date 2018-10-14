@@ -23,5 +23,5 @@ If you can't see any entry with `[FUNcube Dongle V2.0]` name, but you see when i
 
 # Getting started with FUNcube Dongle Pro+ (Windows)
 
-To use FCD+ on Windows - please refer to [official documentation](http://www.funcubedongle.com/?page_id=1225). Currently the application supports FCD+ on Windows via SSB method. It means you have to use separate software like [SDR# (Windows SDR Software Package)](https://airspy.com/download/). Read more at [[SSB audio in source|Audio-in-(SSB---USB)]] page.
+To use FCD+ on Windows - please refer to [official documentation](http://www.funcubedongle.com/?page_id=1225). Currently the application supports FCD+ on Windows via SSB method. It means you have to use separate software like [SDR# (Windows SDR Software Package)](https://airspy.com/download/). Read more at [[SSB audio in source|Audio-in-(SSB---USB)#not-direct-sdr-support]] page.
 
