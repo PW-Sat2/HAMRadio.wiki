@@ -1,4 +1,4 @@
-# Getting started with FUNcube Dongle Pro+
+# Getting started with FUNcube Dongle Pro+ (Linux)
 
 The only requirement to use FUNcube Dongle Pro+ is to make it accessible by a normal user. It's a standard procedure (first step) before using FUNcube in Linux environment. You can check if you can access the receiver using command line (as normal user!):
 
@@ -19,3 +19,9 @@ If you can't see any entry with `[FUNcube Dongle V2.0]` name, but you see when i
 3. Reboot your computer.
 4. Add user to `audio` and `pulse-access` groups: `sudo adduser pwsat2gs audio` and then `sudo adduser pwsat2gs pulse-access`
 5. You should be able to see the device on list ```arecord -l``` (as normal user). Then you are ready to use your dongle with our application.
+
+
+# Getting started with FUNcube Dongle Pro+ (Windows)
+
+To use FCD+ on Windows - please refer to [official documentation](http://www.funcubedongle.com/?page_id=1225). Currently the application supports FCD+ on Windows via SSB method. It means you have to use separate software like [SDR# (Windows SDR Software Package)](https://airspy.com/download/). Read more at [[SSB audio in source|Audio-in-(SSB---USB)]] page.
+
