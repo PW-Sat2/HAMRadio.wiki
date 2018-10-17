@@ -1,4 +1,4 @@
-> Credentials are loaded by the PW-Sat2 Ground Station Application as a zip file and allow you to upload received frames to cloud-based service.
+> Credentials are loaded by the PW-Sat2 Ground Station Application as a json file and allow you to upload received frames to cloud-based service.
 
 ## Obtaining and loading credentials
 ### Obtaining credentials   
