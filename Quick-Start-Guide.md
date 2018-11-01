@@ -31,8 +31,7 @@ Check [[troubleshooting page | Troubleshooting]].
 
 
 ### Application screenshots
-![image](https://user-images.githubusercontent.com/6267528/44865679-439f3280-ac83-11e8-9b99-7dc28577a1de.png)
 
-![image](https://user-images.githubusercontent.com/6267528/44866629-11db9b00-ac86-11e8-960f-dcaca68f5e16.png)
+![screenshot from 2018-09-02 20-56-28 crop](https://user-images.githubusercontent.com/6267528/44960393-676eac80-aeff-11e8-8fb4-562203e6ec83.png)
 
 
