@@ -16,10 +16,10 @@
 9. By default received frames will be uploaded to [[cloud|Cloud-uploader]]. Each uploaded frame has its own UUID - click a link to view frame in the cloud. Telemetry frames are automatically decoded on server (cloud) side.  
 ![image](https://user-images.githubusercontent.com/6267528/44866024-48b0b180-ac84-11e8-90b2-86f6b3cd47ff.png)
 
-### Video Guide
+### Video Guides
 
-[YouTube here]
-  
+[Available soon]
+ 
 ### Troubleshooting
 
 1. Check logs in `logs` directory
