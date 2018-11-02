@@ -13,4 +13,4 @@ It can be run from main application window:
 
 * **Choose proper symbol rate**. Default symbol rate is 1200 Bd, however it can be changed by the PW-Sat2 Operation Team on demand by a telecommand. Lear more [[how to determine current symbol rate|Current-symbol-rate]].
 
-![image](https://user-images.githubusercontent.com/6267528/44960730-e0243780-af04-11e8-8641-7d9f1f82f817.png)
+![image](https://user-images.githubusercontent.com/6267528/47887696-26ccda00-de41-11e8-9cf0-7750bbbcc8a5.png)
