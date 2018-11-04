@@ -13,6 +13,7 @@ Audio in signal source takes **upper sideband** demodulated signal from system a
 
 
 3. After accepting pop-up a new window should appear:   
+
 ![image](https://user-images.githubusercontent.com/6267528/47970726-8289a400-e089-11e8-923a-086fddee4987.PNG)
    * If proper audio source is chosen you should see similar plot
    * Adjust volume to clearly see difference between 'signal' and 'no signal'
