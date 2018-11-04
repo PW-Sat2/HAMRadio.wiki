@@ -4,13 +4,17 @@ Audio in signal source takes **upper sideband** demodulated signal from system a
 ## Usage
 
 1. Choose "Signal source -> Audio in (SSB - USB)" in main window of the PW-Sat2 Ground Station Software and click "Run Source".
-2. A pop-up window with audio recording device name should appear:   
-![image](https://user-images.githubusercontent.com/6267528/45094806-ab8ac880-b11c-11e8-8b4c-a9419785531d.png)   
-In most cases it's sufficient to leave an entry field empty and accept window by clicking "OK". [Click for more info about devices](#recording-devices).
+2. A pop-up window with settings should appear:
+  * audio recording device name - in most cases it's sufficient to leave an entry field empty and accept window by clicking "OK". [Click for more info about devices](#recording-devices).
+  * audio device sampling rate - most common is 48 kHz, adjust to value supported by your sound card
+  * SSB-USB frequency offset - the most tricky one - you have to set a center frequency of your TRX radio about 2 - 3 kHz below PW-Sat2 center frequency (435.275 MHz). So if you are going to set your TRX center frequency to `435275 kHz - 3 kHz = 435272 kHz`, you have to type in `3000 Hz` in this window.
+
+![image](https://user-images.githubusercontent.com/6267528/47970725-8289a400-e089-11e8-88d8-44cea488e4a8.PNG)   
+
+
 3. After accepting pop-up a new window should appear:   
-![image](https://user-images.githubusercontent.com/6267528/45095000-38ce1d00-b11d-11e8-98e3-5d97e111a209.png)
+![image](https://user-images.githubusercontent.com/6267528/47970726-8289a400-e089-11e8-923a-086fddee4987.PNG)
    * If proper audio source is chosen you should see similar plot
-   * Adjust "Frequency below downlink (Hz)" according to your radio demodulator settings
    * Adjust volume to clearly see difference between 'signal' and 'no signal'
 
 4. Run [[Demodulator|Demodulator-decoder]]
