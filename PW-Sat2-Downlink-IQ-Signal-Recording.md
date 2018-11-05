@@ -13,3 +13,8 @@ Frequency offset to be set in I/Q file source: -30000 Hz
 Sample rate: 192 ksps
 ```
 
+Each file contains 8 `periodic message` frames (in groups: 1 + 2 + 5):
+
+![image](https://user-images.githubusercontent.com/6267528/48031516-d4e3c700-e154-11e8-8c3a-a1e8255addd7.png)
+
+
