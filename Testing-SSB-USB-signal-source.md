@@ -26,8 +26,11 @@ Step-by step instruction:
 
 Another option is to play attached audio file that should be similar to a signal from your TRX with SSB-USB demodulator enabled. Baud rate of the PW-Sat2 downlink was set to 1200 bps. 
 
+### How we've created the audio file
+
 Signal was demodulated using SDR# built-in `USB` demodulator (center frequency 3 kHz below PW-Sat2 center frequency, bandwidth 4 kHz). Settings are shown below:
 ![image](https://user-images.githubusercontent.com/6267528/48031251-dbbe0a00-e153-11e8-8e27-ded91a5b6208.png)
+
 
 Download audio file: [1200_bps_audio_ssb_usb_demodulated.wav](http://collectd.titan.gajoch.pl/1200_bps_audio_ssb_usb_demodulated.wav)
 
@@ -46,3 +49,8 @@ Parameters for Audio USB-SSB source (offset `3000 Hz`):
 ![image](https://user-images.githubusercontent.com/6267528/47972777-cbe4ee00-e09f-11e8-92bb-160cb5aa273c.png)
 
 6. Run Demodulator in HAM Desktop Software - you should be able to see decoded frames in Main window of the application.
+
+7. You should receive `periodic message` frames:
+
+![image](https://user-images.githubusercontent.com/6267528/48031516-d4e3c700-e154-11e8-8c3a-a1e8255addd7.png)
+
