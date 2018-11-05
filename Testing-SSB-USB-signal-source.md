@@ -39,7 +39,7 @@ Parameters for Audio USB-SSB source (offset `3000 Hz`):
 
 ### Step-by-step instruction:
 
-1. Install VB-Cable (https://www.vb-audio.com/Cable/) - it's a virtual cable that connects your sound card output and input - so the audio form SDR# can be directed to virtual line in.
+1. Install VB-Cable (https://www.vb-audio.com/Cable/) - it's a virtual cable that connects your sound card output and input - so the audio form SDR# can be directed to virtual line in. Of course you can use physical cable connecting your audio output and line-in in a sound card.
 2. In Windows sound settings set virtual cable as playing and recording devices:
 ![image](https://user-images.githubusercontent.com/6267528/47972639-5e848d80-e09e-11e8-9168-8e5495a84d99.png)
 3. Download [1200_bps_audio_ssb_usb_demodulated.wav](http://collectd.titan.gajoch.pl/1200_bps_audio_ssb_usb_demodulated.wav)
