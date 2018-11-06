@@ -10,9 +10,6 @@ NOTE: We've built a special super-easy to use [application](Receiving-Guide) for
 4. Clone PW-Sat2's `gr-kiss` repository: `git clone https://github.com/PW-Sat2/gr-kiss.git`
 5. Build and install gr-kiss: `cd gr-kiss && mkdir build && cd build && cmake -DCMAKE_INSTALL_PREFIX=~/prefix/default .. && make -j3 &&  make install`
 
-4. Clone PW-Sat2's `gr-kiss` repository: `git clone https://github.com/PW-Sat2/gr-kiss.git`
-5. Build and install gr-kiss: `cd gr-kiss && mkdir build && cd build && cmake -DCMAKE_INSTALL_PREFIX=~/prefix/default .. && make -j3 &&  make install`
-
 6. Clone PW-Sat2's `gr-gpredict-doppler` repository: `git clone https://github.com/PW-Sat2/gr-gpredict-doppler`
 7. Build and install gr-gpredict-doppler: `cd gr-gpredict-doppler && mkdir build && cd build && cmake -DCMAKE_INSTALL_PREFIX=~/prefix/default .. && make -j3 &&  make install`
 
