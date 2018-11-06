@@ -14,8 +14,7 @@ NOTE: We've built a special super-easy to use [application](Receiving-Guide) for
 7. Build and install gr-gpredict-doppler: `cd gr-gpredict-doppler && mkdir build && cd build && cmake -DCMAKE_INSTALL_PREFIX=~/prefix/default .. && make -j3 &&  make install`
 
 8. Run GNURadio by issuing in a teminal following commands:
-`source ~/prefix/default/setup_env.sh`
-`gnuradio-companion`
+`source ~/prefix/default/setup_env.sh` and then: `gnuradio-companion`
 
 9. Clone `GSControl` repository - https://github.com/PW-Sat2/GSControl - it contains several GRC flow graphs to receive and demodulate signal:
   * https://github.com/PW-Sat2/GSControl/tree/master/gnuradio/downlink/source - in this folder are located flow graphs for a few SDR receivers - basically they grab IQ data from the SDR, prepare signal (i.e. decimate to achieve correct sample rate, can receive data about Doppler frequency from GPredict etc.) and send IQ data via ZMQ protocol to demodulator (downlink.grc)
