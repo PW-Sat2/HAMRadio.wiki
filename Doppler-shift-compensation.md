@@ -2,7 +2,7 @@ SDR [[signal sources|Signal-source]] (like FCD+, RTL-SDR, etc.) have built-in fu
 
 # Principle of operation
 
-The idea is to capture bandwidth wide enough to cover Doppler effect shift (about +/- 15 kHz) without SDR center frequency tuning (it could lead to undesired spurious signals during the re-tuning and acquiring the PLL). Hence, mixing is done in software utilizing [Frequency Xlating FIR Filter](http://blog.sdr.hu/grblocks/xlating-fir.html).
+The idea is to capture bandwidth wide enough to cover Doppler effect shift (about +/- 15 kHz) without SDR center frequency tuning (it could lead to undesired spurious signals during the re-tuning and acquiring the PLL). Hence, mixing is done in software.
 
 # Configuration
 
