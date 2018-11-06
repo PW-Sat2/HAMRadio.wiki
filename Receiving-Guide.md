@@ -15,7 +15,7 @@ We would like to invite worldwide radio amateur community to contribute to missi
     6. [[Received frames list|Received-frames-list-and-".frames"-files]]
     7. [[Cloud upload|Cloud-uploader]]
     8. [[Troubleshooting|Troubleshooting]]
-    9. [[Alternative ways|Alternative-ways]]
+    9. [[Alternative ways using GNURadio|Alternative-ways]]
 3. [[Testing your ground station|Testing-your-ground-station]]
     1. [[Creating PW-Sat2 downlink transmitter mock|Creating-PW-Sat2-downlink-transmitter-mock]]
     2. [[PW-Sat2 I/Q recordings|PW-Sat2-Downlink-IQ-Signal-Recording]]
