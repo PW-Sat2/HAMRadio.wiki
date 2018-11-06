@@ -1,6 +1,6 @@
 # Alternative options - GNURadio
 
-NOTE: We've built a special super-easy to use [application](Receiving-Guide) for receiving PW-Sat2 signal and uploading decoded frames to our cloud service. We encourage you to use this method. Here we present an alternative option - GNURadio Companion.
+NOTE: We've built a special, super-easy to use [application](Receiving-Guide) for receiving PW-Sat2 signal and uploading decoded frames to our cloud service. We encourage you to use this method. Here we present an alternative option - GNURadio Companion.
 
 ## How to install GNURadio on Linux
 
