@@ -6,17 +6,16 @@ NOTE: We've built a special super-easy to use [application](Receiving-Guide) for
 
 1. Install PyBOMB: `pip install pybombs`
 2. Install gnuradio via PyBOMBS: https://github.com/gnuradio/gnuradio#how-to-build-gnu-radio
-3. Install `kiss` python module: `pip install kiss`
-4. Clone PW-Sat2's `gr-kiss` repository: `git clone https://github.com/PW-Sat2/gr-kiss.git`
-5. Build and install gr-kiss: `cd gr-kiss && mkdir build && cd build && cmake -DCMAKE_INSTALL_PREFIX=~/prefix/default .. && make -j3 &&  make install`
+3. Clone PW-Sat2's `gr-kiss` repository: `git clone https://github.com/PW-Sat2/gr-kiss.git`
+4. Build and install gr-kiss: `cd gr-kiss && mkdir build && cd build && cmake -DCMAKE_INSTALL_PREFIX=~/prefix/default .. && make -j3 &&  make install`
 
-6. Clone PW-Sat2's `gr-gpredict-doppler` repository: `git clone https://github.com/PW-Sat2/gr-gpredict-doppler`
-7. Build and install gr-gpredict-doppler: `cd gr-gpredict-doppler && mkdir build && cd build && cmake -DCMAKE_INSTALL_PREFIX=~/prefix/default .. && make -j3 &&  make install`
+5. Clone PW-Sat2's `gr-gpredict-doppler` repository: `git clone https://github.com/PW-Sat2/gr-gpredict-doppler`
+6. Build and install gr-gpredict-doppler: `cd gr-gpredict-doppler && mkdir build && cd build && cmake -DCMAKE_INSTALL_PREFIX=~/prefix/default .. && make -j3 &&  make install`
 
-8. Run GNURadio by issuing in a teminal following commands:
+7. Run GNURadio by issuing in a teminal following commands:
 `source ~/prefix/default/setup_env.sh` and then: `gnuradio-companion`
 
-9. Clone `GSControl` repository - https://github.com/PW-Sat2/GSControl - it contains several GRC flow graphs to receive and demodulate signal:
+8. Clone `GSControl` repository - https://github.com/PW-Sat2/GSControl - it contains several GRC flow graphs to receive and demodulate signal:
   * https://github.com/PW-Sat2/GSControl/tree/master/gnuradio/downlink/source - in this folder are located flow graphs for a few SDR receivers - basically they grab IQ data from the SDR, prepare signal (i.e. decimate to achieve correct sample rate, can receive data about Doppler frequency from GPredict etc.) and send IQ data via ZMQ protocol to demodulator (downlink.grc)
   * https://github.com/PW-Sat2/GSControl/blob/master/gnuradio/downlink/downlink.grc - run this flow graph to demodulate signal from your radio - it takes IQ samples from signal source mentioned in previous bullet. Decoded frames are saved in `downlink_frames` file. Note: the file is replaced (i.e. wiped out) each time downlink flow graph is executed. 
 
