@@ -1,3 +1,5 @@
+## NOTE: Launch is scheduled on 19th November 2018!
+
 ## PW-Sat2 Orbit
 
 * [SSO-A rideshare mission](https://forum.nasaspaceflight.com/index.php?topic=38551.0) aboard [SpaceX's Falcon 9](https://www.spacex.com/falcon9)
