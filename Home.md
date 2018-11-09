@@ -1,10 +1,13 @@
 Welcome to the PW-Sat2 HAM Radio wiki! Please have a look at our --> [[Quick Start Guide]] <-- for the basic guide on how to setup and use `PW-Sat2 Ground Station Desktop Application`.
 
-PW-Sat2 Launch date
+Launch date
 ============
-Date: 19th November 2018
-Time: 18:32 GMT (1:32 p.m. EST; 10:32 a.m. PST)
-First expected beacon transmission: around 01:30 - 2:00 GMT (20th November 2018)
+
+* Date: 19th November 2018
+* Time: 18:32 GMT (1:32 p.m. EST; 10:32 a.m. PST)
+* First expected beacon transmission: around 01:30 - 2:00 GMT (20th November 2018)
+
+
 
 ![pwsat2_background](https://user-images.githubusercontent.com/8562400/45184754-36a4b500-b228-11e8-96ca-dd1bb1298c15.jpg)
 
