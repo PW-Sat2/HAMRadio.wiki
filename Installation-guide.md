@@ -7,7 +7,8 @@ Build for supported platforms are available on our [wepbage](http://radio.pw-sat
 Currently we support (and test on) 64-bit:
 * Ubuntu 16.04 - 18.04
 * Debian Stable, Testing
-* Arch   
+* Arch (AUR package available [pw-sat2-gs](https://aur.archlinux.org/packages/pw-sat2-gs/))
+
     
 However the application is expected to work on most of 64-bit Linux distros.
 
@@ -25,6 +26,12 @@ If you're unsure on your OS architecture use `arch` command in terminal to deter
 2. Run a file `PW-Sat2_Ground_Station` by a double-click. After a while main window of applications is expected to pop up:
 
 ![image](https://user-images.githubusercontent.com/6267528/44962751-cf83b980-af24-11e8-8c75-c8846485eb3c.png)
+
+
+##### Arch
+
+AUR package [pw-sat2-gs](https://aur.archlinux.org/packages/pw-sat2-gs/) available thanks to [Teon](https://github.com/teon) contribution!
+
 
 #### Debugging
 
