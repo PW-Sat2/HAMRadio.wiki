@@ -9,7 +9,7 @@ Currently we support (and test on) 64-bit:
 * Debian Stable, Testing
 
 We know that users successfully use the application on:
-* Arch ([[AUR package available|Notes-for-specific-Linux-distros#installation-on-arch]] [pw-sat2-gs](https://aur.archlinux.org/packages/pw-sat2-gs/))
+* Arch ([[AUR package available|Notes-for-specific-Linux-distros#installation-on-arch]])
 * Fedora (see [[known issue with Audio In|Troubleshooting#ssb-usb-audio-in-on-fedora-issue]])
 
     
