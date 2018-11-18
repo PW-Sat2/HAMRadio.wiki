@@ -7,13 +7,15 @@ Build for supported platforms are available on our [wepbage](http://radio.pw-sat
 Currently we support (and test on) 64-bit:
 * Ubuntu 16.04 - 18.04
 * Debian Stable, Testing
+
+We know that users successfully use the application on:
 * Arch (AUR package available [pw-sat2-gs](https://aur.archlinux.org/packages/pw-sat2-gs/))
+* Fedora (see [[known issue with Audio In|Troubleshooting#ssb-usb-audio-in-on-fedora-issue]])
 
     
 However the application is expected to work on most of 64-bit Linux distros.
 
-   
-   
+
 If you're unsure on your OS architecture use `arch` command in terminal to determine if you're running OS with 64-bit architecture.
    
 
@@ -28,9 +30,6 @@ If you're unsure on your OS architecture use `arch` command in terminal to deter
 ![image](https://user-images.githubusercontent.com/6267528/44962751-cf83b980-af24-11e8-8c75-c8846485eb3c.png)
 
 
-##### Arch
-
-AUR package [pw-sat2-gs](https://aur.archlinux.org/packages/pw-sat2-gs/) available thanks to [Teon](https://github.com/teon) contribution!
 
 
 #### Debugging
@@ -46,6 +45,7 @@ cd pw-sat2-gs
 #### Supported platforms
 
 The application is tested on Windows 10 64-bit.
+However our users successfully uses it on Windows 7 and Windows 8/8.1.
 
 #### Running
 
