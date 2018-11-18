@@ -4,7 +4,7 @@
 2. [[Funcube Dongle Pro+ source is not launching on Arch|Troubleshooting#funcube-dongle-pro-source-is-not-launching-on-arch]]
 3. [[RTL-SDR source is not launching|Troubleshooting#rtl-sdr-source-is-not-launching]]
 4. [[Signal source - permission denied|Troubleshooting#signal-source---permission-denied]]
-5. [[SSB-USB audio in on Fedora issue|
+5. [[SSB-USB audio in on Fedora issue|Troubleshooting#ssb-usb-audio-in-on-fedora-issue]]
 
 
 ### Application logs
