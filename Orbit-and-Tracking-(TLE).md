@@ -1,4 +1,5 @@
-## NOTE: Launch is scheduled on 19th November 2018!
+## Important: [SpaceX has requested additional booster inspections](https://twitter.com/SpaceX/status/1063900263570788352) so the launch of SSO-A: SmallSat Express is postponed by a few days. We are waiting for confirmation of a new launch date!
+
 
 ## PW-Sat2 Orbit
 
