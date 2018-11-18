@@ -3,7 +3,7 @@ Welcome to the PW-Sat2 HAM Radio wiki! Please have a look at our --> [[Quick Sta
 Launch date
 ============
 
-## [SpaceX has requested additional booster inspections](https://twitter.com/SpaceX/status/1063900263570788352) so the launch of SSO-A: SmallSat Express is postponed by a few days. We are waiting for confirmation of new launch date!
+## [SpaceX has requested additional booster inspections](https://twitter.com/SpaceX/status/1063900263570788352) so the launch of SSO-A: SmallSat Express is postponed by a few days. We are waiting for confirmation of a new launch date!
 
 
 
