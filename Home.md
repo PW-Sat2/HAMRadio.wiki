@@ -3,9 +3,7 @@ Welcome to the PW-Sat2 HAM Radio wiki! Please have a look at our --> [[Quick Sta
 Launch date
 ============
 
-* Date: 19th November 2018
-* Time: 18:32 GMT (1:32 p.m. EST; 10:32 a.m. PST)
-* First expected beacon transmission: around 01:30 - 2:00 GMT (20th November 2018)
+## [SpaceX has requested additional booster inspections](https://twitter.com/SpaceX/status/1063900263570788352) so the launch of SSO-A: SmallSat Express is postponed by a few days. We are waiting for confirmation of new launch date!
 
 
 
