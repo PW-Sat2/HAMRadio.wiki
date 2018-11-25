@@ -69,5 +69,5 @@ and click 'Run source' to see error message/exception.
 
 ## Technical details
 
-All signal sources are generated from GnuRadio Companion flow graphs, freezed by Pyinstaller and run from the main app.
+All signal sources are generated from GnuRadio Companion flow graphs, frozen by Pyinstaller and run from the main app.
 GnuRadio Companion flow graphs for all signal sources are [available in our repository](https://github.com/PW-Sat2/GSControl/tree/master/gnuradio/downlink/source).
