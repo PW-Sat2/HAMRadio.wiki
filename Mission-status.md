@@ -1,6 +1,6 @@
 > For updates on mission status and important information for radio amateurs follow [our Twitter](https://twitter.com/PWSat2).   
     
-Mission launch date: **mid-November 2018 [TBC]**    
+Mission launch date: **November 28th, 2018 - 7:31 PM GMT+0100**    
 Nominal mission duration: **40 days**    
 Expected mission end date: [TBD]
 
