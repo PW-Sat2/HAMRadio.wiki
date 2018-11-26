@@ -2,7 +2,7 @@
     
 Mission launch date: **November 28th, 2018 - 7:31 PM GMT+0100**    
 Nominal mission duration: **40 days**    
-Expected mission end date: [TBD]
+Expected mission end date: **January 6-7th, 2019 [TBC]**
 
 For more details on mission profile, orbit etc. please visit our [webpage](http://pw-sat.pl/en/home-page/) or [[Orbit and Tracking Wiki page|Orbit-and-Tracking-(TLE)]].
 
