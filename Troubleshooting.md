@@ -4,7 +4,7 @@
 2. [[Funcube Dongle Pro+ source is not launching on Arch|Troubleshooting#funcube-dongle-pro-source-is-not-launching-on-arch]]
 3. [[RTL-SDR source is not launching|Troubleshooting#rtl-sdr-source-is-not-launching]]
 4. [[Signal source - permission denied|Troubleshooting#signal-source---permission-denied]]
-5. [[SSB-USB audio in on Fedora issue|Troubleshooting#ssb-usb-audio-in-on-fedora-issue]]
+5. [[SSB-USB audio in on Fedora/OpenSuse issue|Troubleshooting#ssb-usb-audio-in-on-fedora-issue]]
 
 
 ### Application logs
@@ -108,11 +108,12 @@ RuntimeError: can't open file
 2. Solution: run application in directory where it has rights to create files (or change permissions of current directory).
 
 
-### SSB-USB audio in on Fedora issue
+### SSB-USB audio in on Fedora/OpenSuse issue
 
 #### The problem:
 
-```ALSA lib dlmisc.c:254:(snd1_dlobj_cache_get) Cannot open shared library /usr/lib/x86_64-linux-gnu/alsa-lib/libasound_module_pcm_pulse.so
+```
+ALSA lib dlmisc.c:254:(snd1_dlobj_cache_get) Cannot open shared library /usr/lib/x86_64-linux-gnu/alsa-lib/libasound_module_pcm_pulse.so
 Traceback (most recent call last):
   File "grc_part.py", line 121, in <module>
   File "grc/source/ssb_audio_source/ssb_audio_source_main.py", line 64, in application
@@ -121,11 +122,14 @@ Traceback (most recent call last):
   File "grc/source/ssb_audio_source/ssb_audio_source.py", line 144, in init
   File "gnuradio/audio/audio_swig.py", line 133, in make
 RuntimeError: audio_alsa_source
-[8543] Failed to execute script grc_part```
+[8543] Failed to execute script grc_part
+```
+
 
 #### Solution
 
 1. Make sure that you have `alsa` and `alsa-plugins-pulseaudio` installed
 2. Issue following command:
+
 ```mkdir -p /usr/lib/x86_64-linux-gnu/alsa-lib/
 cp /usr/lib64/alsa-lib/libasound_module_pcm_pulse.so /usr/lib/x86_64-linux-gnu/alsa-lib/libasound_module_pcm_pulse.so```
