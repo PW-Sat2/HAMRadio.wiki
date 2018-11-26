@@ -129,7 +129,7 @@ RuntimeError: audio_alsa_source
 #### Solution
 
 1. Make sure that you have `alsa` and `alsa-plugins-pulseaudio` installed
-2. Issue following command:
+2. Issue following commands:
 
 ```
 mkdir -p /usr/lib/x86_64-linux-gnu/alsa-lib/
