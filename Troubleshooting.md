@@ -131,5 +131,7 @@ RuntimeError: audio_alsa_source
 1. Make sure that you have `alsa` and `alsa-plugins-pulseaudio` installed
 2. Issue following command:
 
-```mkdir -p /usr/lib/x86_64-linux-gnu/alsa-lib/
-cp /usr/lib64/alsa-lib/libasound_module_pcm_pulse.so /usr/lib/x86_64-linux-gnu/alsa-lib/libasound_module_pcm_pulse.so```
+```
+mkdir -p /usr/lib/x86_64-linux-gnu/alsa-lib/
+cp /usr/lib64/alsa-lib/libasound_module_pcm_pulse.so /usr/lib/x86_64-linux-gnu/alsa-lib/libasound_module_pcm_pulse.so
+```
