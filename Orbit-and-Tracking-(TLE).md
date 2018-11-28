@@ -1,4 +1,4 @@
-## SpaceX: Targeting November 28 for launch of Spaceflight SSO-A: SmallSat Express
+## Launch is postponed - NET Dec. 1st 2018 - waiting for confirmation from SpaceX 
 
 
 ## PW-Sat2 Orbit
