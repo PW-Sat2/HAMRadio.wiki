@@ -6,7 +6,7 @@ Please have a look at our --> [[Quick Start Guide]] <-- for the basic guide on h
 Launch date
 ============
 
-### Launch is postponed - NET Dec. 1st 2018 - waiting for confirmation from SpaceX 
+### Launch is postponed - NET Dec. 2nd 2018 - waiting for confirmation from SpaceX 
 
 
 ![pwsat2_background](https://user-images.githubusercontent.com/8562400/45184754-36a4b500-b228-11e8-96ca-dd1bb1298c15.jpg)
