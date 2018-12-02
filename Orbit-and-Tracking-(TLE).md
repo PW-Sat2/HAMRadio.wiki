@@ -1,4 +1,4 @@
-## Launch is postponed - NET Dec. 2nd 2018 - waiting for confirmation from SpaceX 
+## Launch is postponed - NET Dec. 3rd 2018 - waiting for confirmation from SpaceX 
 
 
 ## PW-Sat2 Orbit
