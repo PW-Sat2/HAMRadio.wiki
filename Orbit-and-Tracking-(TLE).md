@@ -1,4 +1,4 @@
-## Launch is postponed - NET Dec. 3rd 2018 - waiting for confirmation from SpaceX 
+## New launch date: Dec. 3rd 2018, 18:32 UTC
 
 
 ## PW-Sat2 Orbit
