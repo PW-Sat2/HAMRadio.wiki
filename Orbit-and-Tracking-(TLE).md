@@ -1,4 +1,6 @@
-## New launch date: Dec. 3rd 2018, 18:32 UTC
+## PW-Sat2 is now in orbit!
+
+launch date: Dec. 3rd 2018, 18:32 UTC, Spaceflight SSO-A: SmallSat Express Mission
 
 
 ## PW-Sat2 Orbit
