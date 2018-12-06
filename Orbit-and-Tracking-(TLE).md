@@ -16,7 +16,7 @@ USSPACECOM/NORAD catalog number for satellites launched on SSO-A SmallSat Expres
 
 ![image](https://user-images.githubusercontent.com/6267528/49599116-73479000-f980-11e8-91c0-67ed0be1aff6.png)
 
-#### Currently (2018-12-06) we use `2018-099T` or `2018-099U` objects with great success but it's not an ideal choice - we're going to find out `S` object.
+#### Currently (2018-12-06) we use `2018-099T` or `2018-099U` objects with great success. Currently those objects are really close to each other and they are the best candidates for PW-Sat2!
 
 #### [Here is the link to `2018-099` TLE](https://www.celestrak.com/NORAD/elements/tle-new.txt). You can also find the objects in GPredict/Orbitron.
 
