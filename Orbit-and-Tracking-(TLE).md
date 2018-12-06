@@ -12,8 +12,13 @@ launch date: Dec. 3rd 2018, 18:32 UTC, Spaceflight SSO-A: SmallSat Express Missi
 
 ## TLE data
 
-Preliminary pre-launch TLE data for GPredict: 
-[Preliminary TLE for SSO-A mission](http://collectd.titan.gajoch.pl/ssoa-isl.txt)
+USSPACECOM/NORAD catalog number for satellites launched on SSO-A SmallSat Express mission are `2018-099*` where `*` is currently (2018-12-06) `A` - `U`. Here is the image showing objects spreading:
+
+![image](https://user-images.githubusercontent.com/6267528/49599116-73479000-f980-11e8-91c0-67ed0be1aff6.png)
+
+#### Currently (2018-12-06) we use `2018-099D` object with great success but it's not an ideal choice - we're going to find out `T` or `U` objects.
+
+#### [Here is the link to `2018-099` TLE](https://www.celestrak.com/NORAD/elements/tle-new.txt). You can also find the objects in GPredict/Orbitron.
 
 ## What is TLE?
 A [two-line element set](https://en.wikipedia.org/wiki/Two-line_element_set) (TLE) is a data format encoding a list of orbital elements of an Earth-orbiting object for a given point in time, the epoch.
