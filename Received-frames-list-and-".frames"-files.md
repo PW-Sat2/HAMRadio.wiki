@@ -31,7 +31,7 @@ Frames should show up on the list with timestamps of reception.
 
 Data in files are saved as CSV.
 
-* First column contains date of frame reception/transmission (2017-11-24_23:58:46:618861) - in a pythonic way `datetime.now().strftime("%Y-%m-%d_%H:%M:%S:%f")`
+* First column contains date of frame reception/transmission (2017-11-24_23:58:46:618861) - in a pythonic way `datetime.datetime.utcfromtimestamp(time.time()).strftime("%Y-%m-%d_%H-%M-%S-%f")`
 * Second column - single letter noting direction of transmission: `U` (uplink) or `D` (downlink)
 * Third column - base64 of full frame contents (from AX.25 address to FCS, inclusive):
 ![image](https://user-images.githubusercontent.com/6267528/44989325-c4b13f00-af8d-11e8-92aa-49acf26ba6e6.png)
