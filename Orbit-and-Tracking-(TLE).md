@@ -11,9 +11,7 @@ launch date: Dec. 3rd 2018, 18:32 UTC, Spaceflight SSO-A: SmallSat Express Missi
 * 97.75 degrees inclination
 
 ## TLE data
-#### Currently (2018-12-07) we use `2018-099U` object with a great success from [tle-new.txt](https://www.celestrak.com/NORAD/elements/tle-new.txt). 
-
-#### You can also find `PWSat 2` object in GPredict/Orbitron etc. (fetched from https://www.amsat.org/amsat/ftp/keps/current/nasabare.txt)
+#### Currently (2018-12-16) we use `2018-099BJ` object with a great success from [tle-new.txt](https://www.celestrak.com/NORAD/elements/tle-new.txt). 
 
 ## What is TLE?
 A [two-line element set](https://en.wikipedia.org/wiki/Two-line_element_set) (TLE) is a data format encoding a list of orbital elements of an Earth-orbiting object for a given point in time, the epoch.
